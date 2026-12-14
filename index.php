@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="relative flex h-28 w-full max-w-2xl items-center justify-center">
       <!-- Stage 1: Logo Zirang Isuzu transparan tanpa kotak putih -->
       <div id="opening-logo" class="absolute flex items-center justify-center opacity-0">
-        <img src="assets/img/logo-zirang-isuzu.png" alt="<?= e(DEALER_NAME) ?>" class="h-20 sm:h-24 w-auto object-contain drop-shadow-[0_12px_28px_rgba(0,0,0,0.45)]">
+        <img src="assets/img/logo-zirang-isuzu.png" alt="<?= e(DEALER_NAME) ?>" class="h-20 sm:h-24 w-auto object-contain">
       </div>
 
       <!-- Stage 2: Tulisan per karakter "SALES ISUZU INDONESIA" (WordLoader) -->
