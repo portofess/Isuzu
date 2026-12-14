@@ -1,4 +1,6 @@
 {
+  "buildCommand": "mkdir -p public && cp -r assets public/assets",
+  "outputDirectory": "public",
   "functions": {
     "api/index.php": {
       "runtime": "vercel-php@0.7.3",

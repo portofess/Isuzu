@@ -33,6 +33,7 @@ if (!in_array($route, $allowedPages, true)) {
 
 unset($_GET['__route']);
 $_SERVER['PHP_SELF'] = '/' . $route;
+header('Content-Type: text/html; charset=UTF-8');
 
 $root = dirname(__DIR__);
 chdir($root);
