@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.3",
+      "includeFiles": "{*.php,includes/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/assets/(.*)", "destination": "/assets/$1" },
+    { "source": "/([a-z0-9-]+\\.php)", "destination": "/api/index.php?__route=$1" },
+    { "source": "/", "destination": "/api/index.php?__route=index.php" }
+  ]
+}
