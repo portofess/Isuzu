@@ -13,6 +13,9 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
   <title><?= e($page_title) ?></title>
   <meta name="description" content="<?= e($page_desc) ?>">
   <link rel="icon" href="assets/img/logo-zirang-isuzu.png">
+  <script>
+    (function(){try{if(localStorage.getItem('isuzu_theme')==='light'){document.documentElement.dataset.theme='light';}}catch(e){}})();
+  </script>
 
   <!-- Fonts: Inter Tight (Display) + Inter (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,8 +73,9 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
     };
   </script>
 
-  <!-- Lucide Icons -->
+  <!-- Lucide Icons & GSAP -->
   <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <link rel="stylesheet" href="assets/css/showroom.css">
 </head>
 <body class="bg-surface text-ink antialiased">
@@ -170,6 +174,12 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
       </ul>
 
       <div class="flex items-center gap-2">
+        <button type="button" data-theme-toggle aria-pressed="false" title="Ganti Tema Warna Website"
+          class="inline-flex h-10 items-center gap-1.5 rounded-full border border-line bg-surface-2 px-3.5 text-[12px] font-semibold text-ink transition hover:border-ink">
+          <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
+          <i data-lucide="palette" data-icon-maroon class="hidden h-4 w-4 text-accent"></i>
+          <span data-theme-label class="hidden sm:inline">Tema Putih</span>
+        </button>
         <a href="<?= e(wa_link()) ?>" target="_blank" rel="noopener" class="btn-gradient hidden sm:inline-flex">
           Konsultasi WA <i data-lucide="arrow-right" class="h-4 w-4"></i>
         </a>
@@ -208,6 +218,11 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
         </nav>
       </div>
       <div class="space-y-2.5 pt-6">
+        <button type="button" data-theme-toggle aria-pressed="false" class="btn btn-outline w-full">
+          <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
+          <i data-lucide="palette" data-icon-maroon class="hidden h-4 w-4 text-accent"></i>
+          <span data-theme-label>Tema Putih</span>
+        </button>
         <a href="<?= e(wa_link()) ?>" target="_blank" rel="noopener" class="btn btn-accent w-full">
           Chat WhatsApp <?= e(PHONE_DISPLAY) ?> <i data-lucide="arrow-right" class="h-4 w-4"></i>
         </a>

@@ -183,3 +183,96 @@ document.addEventListener('DOMContentLoaded', () => {
     );
   });
 });
+
+// 8. Theme Switcher (Maroon <-> Light Studio)
+document.addEventListener('DOMContentLoaded', () => {
+  const html = document.documentElement;
+  const toggles = document.querySelectorAll('[data-theme-toggle]');
+
+  const syncThemeUI = (theme) => {
+    const isLight = theme === 'light';
+    toggles.forEach((btn) => {
+      const label = btn.querySelector('[data-theme-label]');
+      const iconMoon = btn.querySelector('[data-icon-maroon]');
+      const iconSun = btn.querySelector('[data-icon-light]');
+      if (label) label.textContent = isLight ? 'Tema Maroon' : 'Tema Putih';
+      if (iconMoon) iconMoon.classList.toggle('hidden', !isLight);
+      if (iconSun) iconSun.classList.toggle('hidden', isLight);
+      btn.setAttribute('aria-pressed', String(isLight));
+    });
+  };
+
+  syncThemeUI(html.dataset.theme === 'light' ? 'light' : 'maroon');
+
+  toggles.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const next = html.dataset.theme === 'light' ? 'maroon' : 'light';
+      if (next === 'light') {
+        html.dataset.theme = 'light';
+      } else {
+        delete html.dataset.theme;
+      }
+      try {
+        localStorage.setItem('isuzu_theme', next);
+      } catch (e) {}
+      syncThemeUI(next);
+    })
+  );
+
+  // 9. GSAP WordLoader Opening (Logo Zirang Isuzu -> "SALES ISUZU INDONESIA")
+  const opening = document.getElementById('site-opening');
+  if (!opening) return;
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finishOpening = () => {
+    opening.classList.add('hidden');
+    opening.setAttribute('aria-hidden', 'true');
+  };
+
+  document.getElementById('opening-skip')?.addEventListener('click', finishOpening);
+
+  if (prefersReduced || !window.gsap) {
+    finishOpening();
+    return;
+  }
+
+  const tl = window.gsap.timeline({ onComplete: finishOpening });
+
+  // Stage 1: Logo Zirang Isuzu muncul lalu keluar
+  tl.fromTo(
+    '#opening-logo',
+    { opacity: 0, y: 18, scale: 0.92, filter: 'blur(8px)' },
+    { opacity: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: 0.55, ease: 'power2.out' }
+  ).to('#opening-logo', {
+    opacity: 0,
+    y: -10,
+    filter: 'blur(6px)',
+    duration: 0.4,
+    delay: 0.45,
+    ease: 'power2.in',
+  });
+
+  // Stage 2: Gantian muncul tulisan per karakter "SALES ISUZU INDONESIA"
+  tl.fromTo(
+    '.opening-word .char',
+    { opacity: 0, y: 12, filter: 'blur(6px)' },
+    { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.35, stagger: 0.032, ease: 'power2.out' },
+    '-=0.1'
+  ).to('.opening-word .char', {
+    opacity: 0,
+    y: -6,
+    filter: 'blur(4px)',
+    duration: 0.3,
+    delay: 0.45,
+    stagger: 0.02,
+    ease: 'power2.in',
+  });
+
+  // Stage 3: Overlay blur fade-out menampilkan website
+  tl.to(opening, {
+    opacity: 0,
+    filter: 'blur(12px)',
+    duration: 0.45,
+    ease: 'power2.out',
+  });
+});

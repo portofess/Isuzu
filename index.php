@@ -5,17 +5,42 @@ require_once __DIR__ . '/includes/header.php';
 ?>
 
 <main id="beranda" class="pb-10">
-  <!-- ================= HERO-01: Maroon Gradasi + Giant Wordmark + Anti-Tabrak ================= -->
+  <!-- ================= OPENING GSAP WORDLOADER (Logo Zirang Isuzu -> Sales Isuzu Indonesia) ================= -->
+  <div id="site-opening" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center" aria-label="Opening Sales Isuzu Indonesia">
+    <div class="relative flex h-28 w-full max-w-2xl items-center justify-center">
+      <!-- Stage 1: Logo Zirang Isuzu -->
+      <div id="opening-logo" class="absolute flex items-center justify-center rounded-3xl bg-white px-7 py-4 shadow-float opacity-0">
+        <img src="assets/img/logo-zirang-isuzu.png" alt="<?= e(DEALER_NAME) ?>" class="h-14 sm:h-16 w-auto object-contain">
+      </div>
+
+      <!-- Stage 2: Tulisan per karakter "SALES ISUZU INDONESIA" (WordLoader) -->
+      <div class="opening-word absolute flex flex-wrap items-center justify-center gap-x-[0.3em] font-display text-[clamp(1.35rem,4vw,2.6rem)] font-bold uppercase tracking-[0.14em]" aria-label="Sales Isuzu Indonesia">
+        <?php foreach (explode(' ', 'SALES ISUZU INDONESIA') as $w): ?>
+          <span class="inline-flex">
+            <?php foreach (str_split($w) as $ch): ?>
+              <span class="char opacity-0"><?= e($ch) ?></span>
+            <?php endforeach; ?>
+          </span>
+        <?php endforeach; ?>
+      </div>
+    </div>
+
+    <button id="opening-skip" type="button" class="opening-skip mt-10 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[12px] font-medium text-white/85 backdrop-blur-sm transition hover:bg-white/20">
+      Lewati
+    </button>
+  </div>
+
+  <!-- ================= HERO-01: Maroon Gradasi / Putih Studio + Giant Wordmark ================= -->
   <section class="maroon-hero relative overflow-hidden pt-28 sm:pt-32">
     <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
       <div class="relative">
         <!-- Eyebrow di atas wordmark (normal flow, anti-tabrak) -->
         <div class="mb-3 flex flex-wrap items-center gap-2.5">
-          <span class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[12px] font-semibold tracking-wider text-white backdrop-blur-md">
-            <span class="h-2 w-2 rounded-full bg-white"></span>
+          <span class="theme-hero-badge inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[12px] font-semibold tracking-wider text-white backdrop-blur-md">
+            <span class="badge-dot h-2 w-2 rounded-full bg-white"></span>
             <?= e(BRANCH_NAME) ?> · <?= e(SITE_NAME) ?>
           </span>
-          <span class="hidden rounded-full border border-white/20 px-3.5 py-1.5 text-[12px] font-medium text-white/85 sm:inline-flex">
+          <span class="theme-hero-badge hidden rounded-full border border-white/20 px-3.5 py-1.5 text-[12px] font-medium text-white/85 sm:inline-flex">
             <?= e(SITE_DOMAIN) ?>
           </span>
         </div>
@@ -32,24 +57,24 @@ require_once __DIR__ . '/includes/header.php';
 
       <div class="relative z-20 grid gap-10 pb-14 pt-6 lg:-mt-16 lg:grid-cols-[1fr_1.35fr] lg:items-end lg:pb-20">
         <div>
-          <h2 class="font-display text-[clamp(1.7rem,3vw,2.6rem)] font-bold leading-[1.08] tracking-[-0.025em] text-white">
-            Partner Terpercaya<br><span class="text-white/80">Dealer Isuzu Depok.</span>
+          <h2 class="theme-on-canvas font-display text-[clamp(1.7rem,3vw,2.6rem)] font-bold leading-[1.08] tracking-[-0.025em] text-white">
+            Partner Terpercaya<br><span class="theme-on-canvas-muted text-white/80">Dealer Isuzu Depok.</span>
           </h2>
-          <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[12px] text-white/85">
-            <span class="inline-flex items-center gap-1.5"><i data-lucide="circle-check" class="h-3.5 w-3.5 text-white"></i>Tanpa Biaya Konsultasi</span>
-            <span class="inline-flex items-center gap-1.5"><i data-lucide="circle-check" class="h-3.5 w-3.5 text-white"></i>Unit Euro 4 Ready Stock</span>
-            <span class="inline-flex items-center gap-1.5"><i data-lucide="circle-check" class="h-3.5 w-3.5 text-white"></i>Jabodetabek &amp; Nasional</span>
+          <div class="theme-on-canvas-muted mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[12px] text-white/85">
+            <span class="inline-flex items-center gap-1.5"><i data-lucide="circle-check" class="h-3.5 w-3.5 text-current"></i>Tanpa Biaya Konsultasi</span>
+            <span class="inline-flex items-center gap-1.5"><i data-lucide="circle-check" class="h-3.5 w-3.5 text-current"></i>Unit Euro 4 Ready Stock</span>
+            <span class="inline-flex items-center gap-1.5"><i data-lucide="circle-check" class="h-3.5 w-3.5 text-current"></i>Jabodetabek &amp; Nasional</span>
           </div>
           <div class="mt-6 flex flex-wrap gap-3">
-            <a class="btn btn-light" href="<?= e(wa_link('Halo Sales Isuzu Indonesia, saya ingin konsultasi pembelian unit Isuzu.')) ?>" target="_blank" rel="noopener">
+            <a class="btn btn-light theme-btn-primary" href="<?= e(wa_link('Halo Sales Isuzu Indonesia, saya ingin konsultasi pembelian unit Isuzu.')) ?>" target="_blank" rel="noopener">
               Konsultasi Gratis <i data-lucide="arrow-right" class="h-4 w-4 text-accent"></i>
             </a>
-            <a class="btn btn-outline-white" href="#lini-produk">Lihat 14 Model</a>
+            <a class="btn btn-outline-white theme-btn-secondary" href="#lini-produk">Lihat 14 Model</a>
           </div>
         </div>
 
-        <!-- SPEC-01: Spec Strip 4 Kolom di atas Maroon -->
-        <dl class="grid grid-cols-2 gap-y-6 rounded-[24px] border border-white/15 bg-black/20 p-5 backdrop-blur-md sm:grid-cols-4 sm:divide-x sm:divide-white/15">
+        <!-- SPEC-01: Spec Strip 4 Kolom -->
+        <dl class="theme-hero-spec grid grid-cols-2 gap-y-6 rounded-[24px] border border-white/15 bg-black/20 p-5 backdrop-blur-md sm:grid-cols-4 sm:divide-x sm:divide-white/15">
           <div class="sm:px-5 first:sm:pl-2">
             <dt class="text-[11px] text-white/70">Varian Tersedia</dt>
             <dd class="tabular mt-1 font-display text-[clamp(1.4rem,2vw,2rem)] font-semibold text-white">14 Model</dd>
@@ -138,8 +163,8 @@ require_once __DIR__ . '/includes/header.php';
     <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
       <div class="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
         <div>
-          <span class="inline-flex h-7 items-center rounded-full border border-white/25 bg-white/10 px-3 text-[11px] font-medium text-white backdrop-blur-sm">Katalog Lengkap</span>
-          <h2 class="mt-3 font-display text-[clamp(1.8rem,3.4vw,2.75rem)] font-semibold tracking-[-0.03em] text-white">
+          <span class="theme-hero-badge inline-flex h-7 items-center rounded-full border border-white/25 bg-white/10 px-3 text-[11px] font-medium text-white backdrop-blur-sm">Katalog Lengkap</span>
+          <h2 class="theme-on-canvas mt-3 font-display text-[clamp(1.8rem,3.4vw,2.75rem)] font-semibold tracking-[-0.03em] text-white">
             Seluruh Lini Isuzu di <?= e(BRANCH_NAME) ?>
           </h2>
         </div>
@@ -291,26 +316,26 @@ require_once __DIR__ . '/includes/header.php';
     </div>
   </section>
 
-  <!-- ================= SECTION MAROON: Stats Row ================= -->
+  <!-- ================= SECTION MAROON / PUTIH: Stats Row ================= -->
   <section class="py-12 lg:py-16" data-reveal>
     <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
-      <h2 class="text-center font-display text-2xl font-semibold tracking-[-0.02em] text-white">Keunggulan Bermitra dengan <?= e(DEALER_NAME) ?></h2>
-      <dl class="mt-10 grid grid-cols-2 gap-y-10 text-center lg:grid-cols-4 lg:divide-x lg:divide-white/20">
+      <h2 class="theme-on-canvas text-center font-display text-2xl font-semibold tracking-[-0.02em] text-white">Keunggulan Bermitra dengan <?= e(DEALER_NAME) ?></h2>
+      <dl class="theme-stats-list mt-10 grid grid-cols-2 gap-y-10 text-center lg:grid-cols-4 lg:divide-x lg:divide-white/20">
         <div class="flex flex-col-reverse">
-          <dt class="mt-2 text-[12px] text-white/75">tahun pengalaman niaga</dt>
-          <dd class="tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="15" data-suffix="+">15+</dd>
+          <dt class="theme-on-canvas-muted mt-2 text-[12px] text-white/75">tahun pengalaman niaga</dt>
+          <dd class="theme-on-canvas tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="15" data-suffix="+">15+</dd>
         </div>
         <div class="flex flex-col-reverse">
-          <dt class="mt-2 text-[12px] text-white/75">varian produk resmi</dt>
-          <dd class="tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="42" data-suffix="">42</dd>
+          <dt class="theme-on-canvas-muted mt-2 text-[12px] text-white/75">varian produk resmi</dt>
+          <dd class="theme-on-canvas tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="42" data-suffix="">42</dd>
         </div>
         <div class="flex flex-col-reverse">
-          <dt class="mt-2 text-[12px] text-white/75">karoseri rekanan resmi</dt>
-          <dd class="tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="20" data-suffix="+">20+</dd>
+          <dt class="theme-on-canvas-muted mt-2 text-[12px] text-white/75">karoseri rekanan resmi</dt>
+          <dd class="theme-on-canvas tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="20" data-suffix="+">20+</dd>
         </div>
         <div class="flex flex-col-reverse">
-          <dt class="mt-2 text-[12px] text-white/75">layanan purna jual</dt>
-          <dd class="tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="100" data-suffix="%">100%</dd>
+          <dt class="theme-on-canvas-muted mt-2 text-[12px] text-white/75">layanan purna jual</dt>
+          <dd class="theme-on-canvas tabular font-display text-[clamp(2.4rem,4.5vw,3.8rem)] font-light tracking-[-0.03em] text-white" data-count="100" data-suffix="%">100%</dd>
         </div>
       </dl>
     </div>
@@ -394,7 +419,7 @@ require_once __DIR__ . '/includes/header.php';
   <!-- ================= SECTION MAROON: Kunjungi Kami (Dealer Isuzu Depok) ================= -->
   <section class="py-8" data-reveal>
     <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
-      <div class="grid overflow-hidden rounded-[32px] border border-white/20 bg-black/30 text-white backdrop-blur-md lg:grid-cols-[1fr_1.15fr]">
+      <div class="theme-visit-card grid overflow-hidden rounded-[32px] border border-white/20 bg-black/30 text-white backdrop-blur-md lg:grid-cols-[1fr_1.15fr]">
         <div class="p-8 sm:p-10 lg:p-12">
           <span class="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em]">Kunjungi Kami</span>
           <h2 class="mt-4 font-display text-[clamp(1.8rem,3.4vw,2.6rem)] font-bold tracking-[-0.03em]"><?= e(BRANCH_NAME) ?></h2>
