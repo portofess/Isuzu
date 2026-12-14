@@ -95,11 +95,15 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
             Produk <i data-lucide="chevron-down" class="h-3.5 w-3.5 text-muted"></i>
           </a>
           <div class="nav-panel w-[540px] p-4">
+            <a href="produk.php" class="mb-3 flex items-center justify-between rounded-xl bg-accent-50 px-3 py-2 text-[13px] font-bold text-accent transition hover:bg-accent hover:text-white">
+              <span>Semua Isuzu (14 Model Lengkap)</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
             <div class="grid grid-cols-2 gap-4">
               <div>
                 <p class="px-2 pb-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">Pick-up &amp; ELF</p>
-                <a href="produk.php?slug=isuzu-traga" class="block rounded-xl px-2.5 py-1.5 text-[13px] font-medium hover:bg-surface-2">Isuzu Traga</a>
                 <a href="produk.php?kategori=elf" class="block rounded-xl px-2.5 py-1.5 text-[13px] font-semibold text-accent hover:bg-accent-50">Semua Isuzu ELF</a>
+                <a href="produk.php?slug=isuzu-traga" class="block rounded-xl px-2.5 py-1.5 text-[13px] font-medium hover:bg-surface-2">Isuzu Traga</a>
                 <a href="produk.php?slug=isuzu-nlr" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF 4 Ban (NLR)</a>
                 <a href="produk.php?slug=isuzu-nmr" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF 6 Ban (NMR)</a>
                 <a href="produk.php?slug=isuzu-nlr-microbus" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF Microbus</a>
