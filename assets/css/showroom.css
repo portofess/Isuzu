@@ -311,11 +311,6 @@ html[data-theme="light"] #site-opening {
   background: radial-gradient(120% 80% at 50% 0%, #FFFFFF 0%, #F2F3F5 60%, #E5E7EB 100%);
   color: var(--ink);
 }
-html[data-theme="light"] #site-opening .opening-skip {
-  border-color: var(--line-strong);
-  color: var(--ink-2);
-  background: rgba(255, 255, 255, .8);
-}
 .opening-word .char {
   display: inline-block;
   will-change: opacity, transform, filter;

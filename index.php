@@ -8,9 +8,9 @@ require_once __DIR__ . '/includes/header.php';
   <!-- ================= OPENING GSAP WORDLOADER (Logo Zirang Isuzu -> Sales Isuzu Indonesia) ================= -->
   <div id="site-opening" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center" aria-label="Opening Sales Isuzu Indonesia">
     <div class="relative flex h-28 w-full max-w-2xl items-center justify-center">
-      <!-- Stage 1: Logo Zirang Isuzu -->
-      <div id="opening-logo" class="absolute flex items-center justify-center rounded-3xl bg-white px-7 py-4 shadow-float opacity-0">
-        <img src="assets/img/logo-zirang-isuzu.png" alt="<?= e(DEALER_NAME) ?>" class="h-14 sm:h-16 w-auto object-contain">
+      <!-- Stage 1: Logo Zirang Isuzu transparan tanpa kotak putih -->
+      <div id="opening-logo" class="absolute flex items-center justify-center opacity-0">
+        <img src="assets/img/logo-zirang-isuzu.png" alt="<?= e(DEALER_NAME) ?>" class="h-20 sm:h-24 w-auto object-contain drop-shadow-[0_12px_28px_rgba(0,0,0,0.45)]">
       </div>
 
       <!-- Stage 2: Tulisan per karakter "SALES ISUZU INDONESIA" (WordLoader) -->
@@ -24,10 +24,6 @@ require_once __DIR__ . '/includes/header.php';
         <?php endforeach; ?>
       </div>
     </div>
-
-    <button id="opening-skip" type="button" class="opening-skip mt-10 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[12px] font-medium text-white/85 backdrop-blur-sm transition hover:bg-white/20">
-      Lewati
-    </button>
   </div>
 
   <!-- ================= HERO-01: Maroon Gradasi / Putih Studio + Giant Wordmark ================= -->
