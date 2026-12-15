@@ -80,9 +80,9 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
 </head>
 <body class="bg-surface text-ink antialiased">
 
-  <!-- ================= FLOATING PILL NAVBAR ================= -->
-  <header class="fixed inset-x-0 top-0 z-40 px-3 pt-3 sm:px-5 sm:pt-4">
-    <nav id="site-nav" class="glass mx-auto flex h-16 sm:h-[72px] max-w-container items-center justify-between rounded-full pl-5 pr-2.5 text-ink shadow-card transition-all duration-300">
+  <!-- ================= FULL-WIDTH GLASSMORPHISM HEADER ================= -->
+  <header id="site-nav" class="header-glass fixed inset-x-0 top-0 z-40 w-full transition-all duration-300">
+    <nav class="mx-auto flex h-16 sm:h-[72px] max-w-container items-center justify-between px-4 sm:px-6 lg:px-10 text-ink">
       <a href="index.php" class="flex items-center gap-3 shrink-0" aria-label="<?= e(DEALER_NAME) ?> — <?= e(SITE_NAME) ?>">
         <img src="assets/img/logo-zirang-isuzu.png" alt="<?= e(DEALER_NAME) ?>" class="h-11 sm:h-12 w-auto object-contain">
       </a>

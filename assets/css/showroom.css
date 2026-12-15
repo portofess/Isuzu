@@ -163,11 +163,20 @@ body {
 }
 .btn-icon:active { transform: scale(.95); }
 
-/* ===== Navbar & Dropdown ===== */
-#site-nav.is-scrolled {
-  background: rgba(255, 255, 255, .98);
-  box-shadow: var(--shadow-float);
-  border-color: var(--line);
+/* ===== Header Full-Width Glassmorphism & Dropdown ===== */
+.header-glass {
+  background: rgba(255, 255, 255, .74);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, .38);
+}
+.header-glass.is-scrolled {
+  background: rgba(255, 255, 255, .82);
+  border-bottom: 1px solid rgba(14, 14, 16, .08);
+}
+html[data-theme="light"] .header-glass {
+  background: rgba(255, 255, 255, .70);
+  border-bottom: 1px solid rgba(14, 14, 16, .08);
 }
 .nav-dropdown { position: relative; }
 .nav-panel {
