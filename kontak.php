@@ -39,7 +39,10 @@ require_once __DIR__ . '/includes/header.php';
             <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/15"><i data-lucide="mail" class="h-5 w-5"></i></span>
             <div>
               <dt class="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/65">Email</dt>
-              <dd class="mt-0.5 font-medium"><a href="mailto:<?= e(SITE_EMAIL) ?>" class="hover:underline"><?= e(SITE_EMAIL) ?></a></dd>
+              <dd class="mt-0.5 flex flex-col gap-0.5 font-medium">
+                <a href="mailto:<?= e(SITE_EMAIL) ?>" class="hover:underline"><?= e(SITE_EMAIL) ?></a>
+                <a href="mailto:<?= e(SITE_EMAIL_2) ?>" class="hover:underline"><?= e(SITE_EMAIL_2) ?></a>
+              </dd>
             </div>
           </div>
           <div class="flex items-start gap-3.5">

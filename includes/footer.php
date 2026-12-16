@@ -20,7 +20,10 @@
           </li>
           <li class="flex items-start gap-2.5">
             <i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
-            <a href="mailto:<?= e(SITE_EMAIL) ?>" class="hover:text-accent break-all"><?= e(SITE_EMAIL) ?></a>
+            <div class="flex flex-col gap-0.5 break-all">
+              <a href="mailto:<?= e(SITE_EMAIL) ?>" class="hover:text-accent"><?= e(SITE_EMAIL) ?></a>
+              <a href="mailto:<?= e(SITE_EMAIL_2) ?>" class="hover:text-accent"><?= e(SITE_EMAIL_2) ?></a>
+            </div>
           </li>
           <li class="flex items-start gap-2.5">
             <i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
@@ -28,13 +31,23 @@
           </li>
         </ul>
 
-        <!-- 5 Social Media Icons -->
-        <div class="mt-6 flex flex-wrap gap-2">
-          <a href="#facebook" aria-label="Facebook" class="btn-icon h-9 w-9 border border-line text-ink-2 hover:text-accent"><i data-lucide="facebook" class="h-4 w-4"></i></a>
-          <a href="#instagram" aria-label="Instagram" class="btn-icon h-9 w-9 border border-line text-ink-2 hover:text-accent"><i data-lucide="instagram" class="h-4 w-4"></i></a>
-          <a href="#youtube" aria-label="YouTube" class="btn-icon h-9 w-9 border border-line text-ink-2 hover:text-accent"><i data-lucide="youtube" class="h-4 w-4"></i></a>
-          <a href="#tiktok" aria-label="TikTok" class="btn-icon h-9 w-9 border border-line text-ink-2 hover:text-accent"><i data-lucide="music-2" class="h-4 w-4"></i></a>
-          <a href="#linkedin" aria-label="LinkedIn" class="btn-icon h-9 w-9 border border-line text-ink-2 hover:text-accent"><i data-lucide="linkedin" class="h-4 w-4"></i></a>
+        <!-- 3 Social Media Icons (IG + FB + TikTok) dengan SVG pasti muncul -->
+        <div class="mt-6 flex flex-wrap gap-2.5">
+          <a href="<?= e(SOCIAL_IG) ?>" target="_blank" rel="noopener" aria-label="Instagram Sales Isuzu Indonesia" title="Instagram" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
+            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="<?= e(SOCIAL_FB) ?>" target="_blank" rel="noopener" aria-label="Facebook Sales Isuzu Indonesia" title="Facebook" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
+            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true">
+              <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3H10v8h3.5z"/>
+            </svg>
+          </a>
+          <a href="<?= e(SOCIAL_TIKTOK) ?>" target="_blank" rel="noopener" aria-label="TikTok Sales Isuzu Indonesia" title="TikTok" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
+            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.7a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/>
+            </svg>
+          </a>
         </div>
       </div>
 
@@ -74,14 +87,6 @@
           <li><a class="hover:text-accent" href="produk.php?slug=isuzu-dmax">Isuzu D-Max</a></li>
           <li><a class="hover:text-accent" href="produk.php?slug=isuzu-mux">Isuzu MU-X</a></li>
         </ul>
-      </div>
-    </div>
-
-    <div class="mx-auto mt-12 flex max-w-container flex-col justify-between gap-3 border-t border-line pt-6 text-[12px] text-faint sm:flex-row">
-      <p>© 2026 <?= e(DEALER_NAME) ?> — <?= e(SITE_NAME) ?> (<?= e(SITE_DOMAIN) ?>). Hak cipta dilindungi.</p>
-      <div class="flex gap-5">
-        <a class="hover:text-ink" href="kontak.php">Dealer Isuzu Depok</a>
-        <a class="hover:text-ink" href="daftar-harga.php">Harga OTR 2026</a>
       </div>
     </div>
   </footer>
