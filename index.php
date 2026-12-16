@@ -45,10 +45,9 @@ require_once __DIR__ . '/includes/header.php';
           ISUZU
         </h1>
 
-        <div class="relative mt-4 sm:-mt-[4vw] ml-auto w-full lg:-mt-[8vw] lg:w-[60%]">
-          <div class="overflow-hidden rounded-[24px] sm:rounded-[28px] bg-white shadow-float border border-white/25">
-            <img src="assets/img/hero-lineup.jpg" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="relative z-10 w-full h-auto object-cover" fetchpriority="high">
-          </div>
+        <div class="relative mt-2 sm:-mt-[5vw] ml-auto w-full lg:-mt-[9vw] lg:w-[68%]">
+          <span class="floor-shadow"></span>
+          <img src="assets/img/hero-lineup.png" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="car-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
         </div>
       </div>
 
