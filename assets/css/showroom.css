@@ -111,11 +111,23 @@ body {
   background: radial-gradient(100% 80% at 50% 10%, #8A1120 0%, #4A050D 55%, #230206 100%);
   color: #FFFFFF;
 }
-.car-shadow { filter: drop-shadow(0 32px 28px rgba(0, 0, 0, .42)); }
+.car-shadow { filter: drop-shadow(0 12px 14px rgba(0, 0, 0, .14)); }
 .floor-shadow {
-  position: absolute; left: 10%; right: 10%; bottom: 4%; height: 14%;
-  background: radial-gradient(50% 50% at 50% 50%, rgba(0, 0, 0, .45), transparent 72%);
-  filter: blur(10px); z-index: 0; pointer-events: none;
+  position: absolute; left: 12%; right: 12%; bottom: 2%; height: 8%;
+  background: radial-gradient(50% 50% at 50% 50%, rgba(0, 0, 0, .14), transparent 72%);
+  filter: blur(14px); z-index: 0; pointer-events: none;
+}
+.promo-banner-overlay {
+  background: linear-gradient(90deg, rgba(45, 3, 8, .95) 0%, rgba(74, 5, 13, .75) 50%, transparent 100%);
+}
+html[data-theme="light"] .promo-banner-overlay {
+  background: linear-gradient(90deg, rgba(14, 14, 18, .92) 0%, rgba(20, 20, 24, .70) 50%, transparent 100%);
+}
+.promo-hero-dark {
+  background: radial-gradient(90% 100% at 85% 40%, rgba(var(--accent-rgb), .38), #141417 58%, #0B0B0D 100%);
+}
+html[data-theme="light"] .promo-hero-dark {
+  background: linear-gradient(125deg, #111216 0%, #1C1D22 55%, #0B0B0D 100%);
 }
 .watermark-dark {
   color: transparent;

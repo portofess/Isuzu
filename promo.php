@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/data.php';
 
@@ -11,7 +11,7 @@ require_once __DIR__ . '/includes/header.php';
 <main class="pt-28 pb-10">
   <section class="layer-white mx-3 my-4 px-5 py-10 sm:mx-5 sm:px-8 lg:mx-8 lg:px-12 lg:py-14" data-reveal><div class="mx-auto max-w-container">
     <!-- Dark Promo Hero -->
-    <div class="relative overflow-hidden rounded-[28px] bg-dark p-8 text-white sm:p-12" style="background:radial-gradient(90% 100% at 85% 40%, rgba(var(--accent-rgb),.38), #141417 58%, #0B0B0D 100%);">
+    <div class="promo-hero-dark relative overflow-hidden rounded-[28px] bg-dark p-8 text-white sm:p-12">
       <span class="glass-dark inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-medium">
         <i data-lucide="zap" class="h-3.5 w-3.5 text-accent"></i> Program 2026 Â· <?= e(BRANCH_NAME) ?>
       </span>
