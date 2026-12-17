@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="light">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,7 @@
   <meta name="description" content="Kabin luas hingga 20 kursi dengan suspensi nyaman untuk travel &amp; pariwisata.">
   <link rel="icon" href="../assets/img/logo-zirang-isuzu.png">
   <script>
-    (function(){try{if(localStorage.getItem('isuzu_theme')==='maroon'){delete document.documentElement.dataset.theme;}}catch(e){}})();
+    (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}}catch(e){}})();
   </script>
 
   <!-- Fonts: Inter Tight (Display) + Inter (Body) -->

@@ -6,7 +6,7 @@ $page_title = $page_title ?? (SITE_NAME . ' — ' . BRANCH_NAME);
 $page_desc  = $page_desc ?? SITE_TAGLINE;
 ?>
 <!DOCTYPE html>
-<html lang="id" data-theme="light">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
   <meta name="description" content="<?= e($page_desc) ?>">
   <link rel="icon" href="assets/img/logo-zirang-isuzu.png">
   <script>
-    (function(){try{if(localStorage.getItem('isuzu_theme')==='maroon'){delete document.documentElement.dataset.theme;}}catch(e){}})();
+    (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}}catch(e){}})();
   </script>
 
   <!-- Fonts: Inter Tight (Display) + Inter (Body) -->
