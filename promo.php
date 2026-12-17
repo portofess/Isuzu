@@ -30,11 +30,11 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <!-- Promo Grid -->
-    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-filter-grid="tipe">
       <?php foreach ($ISUZU_PROMOS as $p):
         if ($tipe !== '' && $p['id'] !== $tipe) continue;
       ?>
-        <article class="flex flex-col justify-between overflow-hidden rounded-[24px] border border-line bg-white shadow-xs transition hover:-translate-y-1 hover:shadow-float">
+        <article data-filter-value="<?= e($p['id']) ?>" class="flex flex-col justify-between overflow-hidden rounded-[24px] border border-line bg-white shadow-xs transition hover:-translate-y-1 hover:shadow-float">
           <div>
             <div class="relative aspect-[16/10] overflow-hidden bg-surface-2">
               <img src="<?= e($p['image']) ?>" alt="<?= e($p['title']) ?>" loading="lazy" class="h-full w-full object-cover">

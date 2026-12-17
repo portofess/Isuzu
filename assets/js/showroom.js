@@ -276,3 +276,30 @@ document.addEventListener('DOMContentLoaded', () => {
     ease: 'power2.out',
   });
 });
+
+// 10. Static HTML query-param filter (kategori, tipe, sektor)
+document.addEventListener('DOMContentLoaded', () => {
+  const params = new URLSearchParams(window.location.search);
+  document.querySelectorAll('[data-filter-grid]').forEach((grid) => {
+    const key = grid.getAttribute('data-filter-grid');
+    const val = params.get(key) || '';
+    if (!val) return;
+    grid.querySelectorAll('[data-filter-value]').forEach((card) => {
+      if (card.getAttribute('data-filter-value') !== val) {
+        card.classList.add('hidden');
+      }
+    });
+    // Highlight matching filter pill
+    document.querySelectorAll(`a[href*="${key}="], a[href="produk.html"], a[href="promo.html"], a[href="business-hub.html"]`).forEach((btn) => {
+      const href = btn.getAttribute('href') || '';
+      const isMatch = href.includes(`${key}=${val}`);
+      if (isMatch) {
+        btn.classList.remove('bg-white', 'bg-white/10', 'border', 'border-line', 'text-ink-2');
+        btn.classList.add(key === 'tipe' ? 'btn-accent' : 'btn-dark', 'text-white');
+      } else if (!href.includes(`${key}=`)) {
+        btn.classList.remove('btn-dark', 'btn-accent');
+        btn.classList.add(key === 'tipe' ? 'bg-white/10' : 'bg-white', 'border', 'border-line', key === 'tipe' ? 'text-white' : 'text-ink-2');
+      }
+    });
+  });
+});

@@ -23,11 +23,11 @@ require_once __DIR__ . '/includes/header.php';
       </div>
     </div>
 
-    <div class="mt-10 grid gap-6 lg:grid-cols-2">
+    <div class="mt-10 grid gap-6 lg:grid-cols-2" data-filter-grid="sektor">
       <?php foreach ($BUSINESS_SECTORS as $bs):
         if ($sektor !== '' && $bs['id'] !== $sektor) continue;
       ?>
-        <article class="flex flex-col justify-between overflow-hidden rounded-[26px] border border-line bg-white shadow-xs">
+        <article data-filter-value="<?= e($bs['id']) ?>" class="flex flex-col justify-between overflow-hidden rounded-[26px] border border-line bg-white shadow-xs">
           <div>
             <div class="aspect-[16/9] overflow-hidden bg-surface-2">
               <img src="<?= e($bs['image']) ?>" alt="<?= e($bs['title']) ?>" loading="lazy" class="h-full w-full object-cover">

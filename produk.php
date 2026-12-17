@@ -151,11 +151,11 @@ require_once __DIR__ . '/includes/header.php';
         </div>
       </div>
 
-      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" data-filter-grid="kategori">
         <?php foreach ($ISUZU_MODELS as $model):
           if ($kategori !== '' && $model['category'] !== $kategori) continue;
         ?>
-          <article class="group flex flex-col justify-between rounded-[22px] border border-line bg-white p-5 transition hover:-translate-y-1 hover:shadow-float">
+          <article data-filter-value="<?= e($model['category']) ?>" class="group flex flex-col justify-between rounded-[22px] border border-line bg-white p-5 transition hover:-translate-y-1 hover:shadow-float">
             <div>
               <div class="flex items-start justify-between gap-2">
                 <div>

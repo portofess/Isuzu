@@ -1,0 +1,483 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isuzu Microbus â€” Spesifikasi &amp; Harga 2026 | Sales Isuzu Indonesia</title>
+  <meta name="description" content="Kabin luas hingga 20 kursi dengan suspensi nyaman untuk travel &amp; pariwisata.">
+  <link rel="icon" href="../assets/img/logo-zirang-isuzu.png">
+  <script>
+    (function(){try{if(localStorage.getItem('isuzu_theme')==='maroon'){delete document.documentElement.dataset.theme;}}catch(e){}})();
+  </script>
+
+  <!-- Fonts: Inter Tight (Display) + Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: 'var(--canvas)',
+            surface: 'var(--surface)',
+            'surface-2': 'var(--surface-2)',
+            'surface-3': 'var(--surface-3)',
+            ink: 'var(--ink)',
+            'ink-2': 'var(--ink-2)',
+            muted: 'var(--muted)',
+            faint: 'var(--faint)',
+            dark: 'var(--dark)',
+            accent: {
+              DEFAULT: 'var(--accent)',
+              600: 'var(--accent-600)',
+              700: 'var(--accent-700)',
+              50: 'var(--accent-50)'
+            },
+            success: {
+              DEFAULT: 'var(--success)',
+              50: 'var(--success-50)'
+            },
+            line: 'var(--line)'
+          },
+          fontFamily: {
+            display: ['"Inter Tight"', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          },
+          borderRadius: {
+            xl2: 'var(--r-xl)',
+            lg2: 'var(--r-lg)',
+            md2: 'var(--r-md)'
+          },
+          boxShadow: {
+            xs: 'var(--shadow-xs)',
+            card: 'var(--shadow-card)',
+            float: 'var(--shadow-float)',
+            glow: 'var(--accent-glow)'
+          },
+          maxWidth: {
+            container: 'var(--container)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons & GSAP -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <link rel="stylesheet" href="../assets/css/showroom.css">
+</head>
+<body class="bg-surface text-ink antialiased">
+
+  <!-- ================= FULL-WIDTH GLASSMORPHISM HEADER ================= -->
+  <header id="site-nav" class="header-glass fixed inset-x-0 top-0 z-40 w-full transition-all duration-300">
+    <nav class="mx-auto flex h-16 sm:h-[72px] max-w-container items-center justify-between px-4 sm:px-6 lg:px-10 text-ink">
+      <a href="../index.html" class="flex items-center gap-3 shrink-0" aria-label="Zirang Isuzu — Sales Isuzu Indonesia">
+        <img src="../assets/img/logo-zirang-isuzu.png" alt="Zirang Isuzu" class="h-11 sm:h-12 w-auto object-contain">
+      </a>
+
+      <ul class="hidden items-center gap-5 text-[13px] font-medium xl:flex">
+        <li><a class="transition text-ink-2 hover:text-ink" href="../index.html">Home</a></li>
+
+        <li class="nav-dropdown">
+          <a href="../produk.html" class="inline-flex items-center gap-1 py-2 transition text-ink font-semibold">
+            Produk <i data-lucide="chevron-down" class="h-3.5 w-3.5 text-muted"></i>
+          </a>
+          <div class="nav-panel w-[540px] p-4">
+            <a href="../produk.html" class="mb-3 flex items-center justify-between rounded-xl bg-accent-50 px-3 py-2 text-[13px] font-bold text-accent transition hover:bg-accent hover:text-white">
+              <span>Semua Isuzu (14 Model Lengkap)</span>
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <p class="px-2 pb-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">Pick-up &amp; ELF</p>
+                <a href="../produk.html?kategori=elf" class="block rounded-xl px-2.5 py-1.5 text-[13px] font-semibold text-accent hover:bg-accent-50">Semua Isuzu ELF</a>
+                <a href="../produk/isuzu-traga.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] font-medium hover:bg-surface-2">Isuzu Traga</a>
+                <a href="../produk/isuzu-nlr.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF 4 Ban (NLR)</a>
+                <a href="../produk/isuzu-nmr.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF 6 Ban (NMR)</a>
+                <a href="../produk/isuzu-nlr-microbus.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF Microbus</a>
+                <a href="../produk/isuzu-nqr-bus.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF NQR Bus</a>
+                <a href="../produk/isuzu-nps-4x4.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu ELF NPS (4x4)</a>
+              </div>
+              <div>
+                <p class="px-2 pb-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">GIGA &amp; Passenger</p>
+                <a href="../produk.html?kategori=giga" class="block rounded-xl px-2.5 py-1.5 text-[13px] font-semibold text-accent hover:bg-accent-50">Semua Isuzu GIGA</a>
+                <a href="../produk/isuzu-giga-frr.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu FRR 6 Ban</a>
+                <a href="../produk/isuzu-giga-ftr.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu FTR 6 Ban</a>
+                <a href="../produk/isuzu-giga-fvr.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu FVR 6 Ban</a>
+                <a href="../produk/isuzu-giga-fvm.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu FVM 10 Ban</a>
+                <a href="../produk/isuzu-giga-fvz.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu FVZ 10 Ban</a>
+                <a href="../produk/isuzu-giga-tractor-head.html" class="block rounded-xl px-2.5 py-1.5 text-[13px] hover:bg-surface-2">Isuzu Tractor Head</a>
+                <div class="mt-1.5 border-t border-line pt-1.5 flex gap-2">
+                  <a href="../produk/isuzu-dmax.html" class="flex-1 rounded-xl px-2.5 py-1.5 text-[13px] font-medium hover:bg-surface-2">D-Max</a>
+                  <a href="../produk/isuzu-mux.html" class="flex-1 rounded-xl px-2.5 py-1.5 text-[13px] font-medium hover:bg-surface-2">MU-X</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-dropdown">
+          <a href="../promo.html" class="inline-flex items-center gap-1 py-2 transition text-ink-2 hover:text-ink">
+            Promo <i data-lucide="chevron-down" class="h-3.5 w-3.5 text-muted"></i>
+          </a>
+          <div class="nav-panel">
+            <a href="../promo.html" class="block rounded-xl px-3 py-2 text-[13px] font-semibold text-accent hover:bg-accent-50">Semua Promo 2026</a>
+            <a href="../promo.html?tipe=traga" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Promo Isuzu Traga</a>
+            <a href="../promo.html?tipe=nlr" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Promo Isuzu NLR</a>
+            <a href="../promo.html?tipe=nmr" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Promo Isuzu NMR</a>
+            <a href="../promo.html?tipe=microbus" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Promo ELF Microbus</a>
+            <a href="../promo.html?tipe=nqr" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Promo Medium Bus</a>
+            <a href="../promo.html?tipe=giga" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Promo Isuzu GIGA</a>
+          </div>
+        </li>
+
+        <li><a class="transition text-ink-2 hover:text-ink" href="../dana-tunai.html">Dana Tunai</a></li>
+
+        <li class="nav-dropdown">
+          <a href="../business-hub.html" class="inline-flex items-center gap-1 py-2 transition text-ink-2 hover:text-ink">
+            Business Hub <i data-lucide="chevron-down" class="h-3.5 w-3.5 text-muted"></i>
+          </a>
+          <div class="nav-panel">
+            <a href="../business-hub.html" class="block rounded-xl px-3 py-2 text-[13px] font-semibold text-accent hover:bg-accent-50">Semua Sektor Bisnis</a>
+            <a href="../business-hub.html?sektor=fmcg" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Distribusi FMCG</a>
+            <a href="../business-hub.html?sektor=logistik" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Logistik Indonesia</a>
+            <a href="../business-hub.html?sektor=retail" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Retail Business Hub</a>
+            <a href="../business-hub.html?sektor=ecommerce" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">E-Commerce Fulfillment</a>
+          </div>
+        </li>
+
+        <li><a class="transition text-ink-2 hover:text-ink" href="../daftar-harga.html">Price List</a></li>
+        <li><a class="transition text-ink-2 hover:text-ink" href="../brosur.html">Brosur</a></li>
+
+        <li class="nav-dropdown">
+          <a href="../simulasi-kredit.html" class="inline-flex items-center gap-1 py-2 transition">
+            Tools <i data-lucide="chevron-down" class="h-3.5 w-3.5 text-muted"></i>
+          </a>
+          <div class="nav-panel">
+            <a href="../kalkulator-bbm.html" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Kalkulator BBM Solar</a>
+            <a href="../simulasi-kredit.html" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Simulasi Kredit</a>
+            <a href="../isuzu-advisor.html" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Isuzu Advisor</a>
+            <a href="../tender.html" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Form Tender Armada</a>
+            <a href="../wawasan.html" class="block rounded-xl px-3 py-1.5 text-[13px] hover:bg-surface-2">Wawasan Niaga</a>
+          </div>
+        </li>
+
+        <li><a class="transition text-ink-2 hover:text-ink" href="../kontak.html">Kontak</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <button type="button" data-theme-toggle aria-pressed="false" title="Ganti Tema Warna Website"
+          class="inline-flex h-10 items-center gap-1.5 rounded-full border border-line bg-surface-2 px-3.5 text-[12px] font-semibold text-ink transition hover:border-ink">
+          <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
+          <i data-lucide="palette" data-icon-maroon class="hidden h-4 w-4 text-accent"></i>
+          <span data-theme-label class="hidden sm:inline">Tema Putih</span>
+        </button>
+        <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20ingin%20konsultasi%20pembelian%20unit%20Isuzu." target="_blank" rel="noopener" class="btn-gradient hidden sm:inline-flex">
+          Konsultasi WA <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+        <button type="button" class="grid h-10 w-10 place-items-center rounded-full bg-white shadow-xs xl:hidden" aria-label="Buka menu navigasi" data-menu-open>
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= MOBILE SLIDE-OVER DRAWER ================= -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/40 backdrop-blur-sm" data-menu-close></div>
+    <aside class="absolute inset-y-2 right-2 flex w-[min(88vw,380px)] flex-col justify-between overflow-y-auto rounded-[24px] bg-white p-6 shadow-float">
+      <div>
+        <div class="flex items-center justify-between">
+          <img src="../assets/img/logo-zirang-isuzu.png" alt="Zirang Isuzu" class="h-10 w-auto">
+          <button type="button" class="btn-icon h-10 w-10 border border-line" data-menu-close aria-label="Tutup menu">
+            <i data-lucide="x" class="h-5 w-5"></i>
+          </button>
+        </div>
+        <nav class="mt-6 flex flex-col divide-y divide-[var(--line)] text-[16px] font-semibold">
+          <a href="../index.html" class="py-3">Home</a>
+          <a href="../produk.html" class="py-3">Produk Isuzu (14 Model)</a>
+          <a href="../promo.html" class="py-3">Promo 2026</a>
+          <a href="../dana-tunai.html" class="py-3">Dana Tunai Truk</a>
+          <a href="../business-hub.html" class="py-3">Business Hub</a>
+          <a href="../daftar-harga.html" class="py-3">Daftar Harga (Price List)</a>
+          <a href="../brosur.html" class="py-3">Brosur Terbaru</a>
+          <a href="../simulasi-kredit.html" class="py-3">Simulasi Kredit</a>
+          <a href="../kalkulator-bbm.html" class="py-3">Kalkulator BBM Solar</a>
+          <a href="../isuzu-advisor.html" class="py-3">Isuzu Advisor</a>
+          <a href="../tender.html" class="py-3">Form Tender Armada</a>
+          <a href="../wawasan.html" class="py-3">Wawasan Niaga</a>
+          <a href="../kontak.html" class="py-3">Kontak Dealer Depok</a>
+        </nav>
+      </div>
+      <div class="space-y-2.5 pt-6">
+        <button type="button" data-theme-toggle aria-pressed="false" class="btn btn-outline w-full">
+          <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
+          <i data-lucide="palette" data-icon-maroon class="hidden h-4 w-4 text-accent"></i>
+          <span data-theme-label>Tema Putih</span>
+        </button>
+        <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20ingin%20konsultasi%20pembelian%20unit%20Isuzu." target="_blank" rel="noopener" class="btn btn-accent w-full">
+          Chat WhatsApp 0877 9888 3000 <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </a>
+        <a href="../simulasi-kredit.html" class="btn btn-outline w-full">Hitung Simulasi Kredit</a>
+      </div>
+    </aside>
+  </div>
+
+<main class="pt-28 pb-10">
+      <!-- ================= DETAIL MODEL (Gaya R1 Kanan + R3 Studio) ================= -->
+    <section class="layer-white mx-3 my-4 px-5 py-10 sm:mx-5 sm:px-8 lg:mx-8 lg:px-12 lg:py-14" data-reveal>
+      <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
+        <a href="../produk.html" class="inline-flex items-center gap-1.5 text-[13px] font-medium text-muted hover:text-ink">
+          <i data-lucide="arrow-left" class="h-4 w-4"></i> Kembali ke Katalog Produk
+        </a>
+
+        <div class="mt-6 grid items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.26em] text-accent">ELF Microbus Pariwisata</p>
+            <h1 class="mt-2 font-display text-[clamp(2.4rem,5vw,4.25rem)] font-bold leading-[.96] tracking-[-0.04em]">
+              Isuzu Microbus            </h1>
+            <p class="mt-4 text-[15px] leading-relaxed text-ink-2">Isuzu ELF NLR Microbus menjadi standar armada travel antar kota, shuttle karyawan, dan pariwisata keluarga. Kabin lapang, AC merata, dan biaya perawatan rendah.</p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-6 rounded-[20px] border border-line bg-white p-5 shadow-xs">
+              <div>
+                <p class="text-[11px] uppercase tracking-wider text-muted">OTR DKI Jakarta</p>
+                <p class="tabular mt-0.5 font-display text-2xl font-bold text-ink">Mulai Rp 596.000.000</p>
+              </div>
+              <div class="flex flex-wrap gap-2 sm:ml-auto">
+                <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20tertarik%20dengan%20unit%20Isuzu%20Microbus.%20Mohon%20info%20harga%20%26%20promo." target="_blank" rel="noopener" class="btn btn-accent">
+                  Pesan / Konsultasi <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                </a>
+                <a href="../simulasi-kredit.html" class="btn btn-outline">Simulasi Kredit</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative overflow-hidden rounded-[28px] bg-white p-6 shadow-card">
+            <span aria-hidden="true" class="watermark-dark pointer-events-none absolute inset-x-0 top-2 text-center font-display text-[clamp(3rem,8vw,6.5rem)] font-bold leading-none tracking-[-0.04em]">MICROBUS</span>
+            <img src="../assets/img/models/elf-microbus.jpg" alt="Isuzu Microbus" class="relative z-10 mx-auto aspect-[16/10] w-full rounded-2xl object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEC-02: Spec Tile Grid 6 Kotak -->
+    <section class="layer-white mx-3 my-6 px-5 py-12 sm:mx-5 sm:px-8 lg:mx-8 lg:px-12" data-reveal>
+      <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-2xl font-bold tracking-[-0.02em]">Spesifikasi Utama</h2>
+          <a href="../brosur.html" class="text-[13px] font-semibold text-accent hover:underline">Lihat Brosur 2026 â€º</a>
+        </div>
+        <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+                      <div class="rounded-2xl border border-line bg-surface-2 p-4">
+              <i data-lucide="gauge" class="h-5 w-5 text-accent"></i>
+              <p class="mt-3 text-[11px] text-muted">Mesin</p>
+              <p class="mt-0.5 text-[15px] font-semibold text-ink">2.999 cc Euro 4</p>
+            </div>
+                      <div class="rounded-2xl border border-line bg-surface-2 p-4">
+              <i data-lucide="zap" class="h-5 w-5 text-accent"></i>
+              <p class="mt-3 text-[11px] text-muted">Tenaga Maks.</p>
+              <p class="mt-0.5 text-[15px] font-semibold text-ink">120 PS</p>
+            </div>
+                      <div class="rounded-2xl border border-line bg-surface-2 p-4">
+              <i data-lucide="users" class="h-5 w-5 text-accent"></i>
+              <p class="mt-3 text-[11px] text-muted">Kapasitas</p>
+              <p class="mt-0.5 text-[15px] font-semibold text-ink">16 – 20 Kursi</p>
+            </div>
+                      <div class="rounded-2xl border border-line bg-surface-2 p-4">
+              <i data-lucide="snowflake" class="h-5 w-5 text-accent"></i>
+              <p class="mt-3 text-[11px] text-muted">Pendingin</p>
+              <p class="mt-0.5 text-[15px] font-semibold text-ink">AC Ducting</p>
+            </div>
+                      <div class="rounded-2xl border border-line bg-surface-2 p-4">
+              <i data-lucide="cog" class="h-5 w-5 text-accent"></i>
+              <p class="mt-3 text-[11px] text-muted">Transmisi</p>
+              <p class="mt-0.5 text-[15px] font-semibold text-ink">5-Speed Manual</p>
+            </div>
+                      <div class="rounded-2xl border border-line bg-surface-2 p-4">
+              <i data-lucide="shield-check" class="h-5 w-5 text-accent"></i>
+              <p class="mt-3 text-[11px] text-muted">Garansi</p>
+              <p class="mt-0.5 text-[15px] font-semibold text-ink">3 Thn / 100rb km</p>
+            </div>
+                  </div>
+      </div>
+    </section>
+
+    <!-- Tabel Varian Harga + Rekomendasi Karoseri -->
+    <section class="layer-soft mx-3 my-6 px-5 py-12 sm:mx-5 sm:px-8 lg:mx-8 lg:px-12" data-reveal>
+      <div class="mx-auto grid max-w-container gap-8 px-4 sm:px-6 lg:grid-cols-[1.5fr_1fr] lg:px-10">
+        <div class="rounded-[24px] border border-line bg-white p-6 shadow-xs sm:p-8">
+          <h2 class="font-display text-xl font-bold">Daftar Harga Varian Isuzu Microbus (2026)</h2>
+          <p class="mt-1 text-[13px] text-muted">Harga OTR DKI Jakarta â€” hubungi 0877 9888 3000 untuk diskon &amp; paket karoseri.</p>
+
+          <div class="mt-5 overflow-x-auto">
+            <table class="w-full text-left text-[14px]">
+              <thead class="border-b border-line text-[11px] uppercase tracking-wider text-muted">
+                <tr>
+                  <th class="py-3 pr-4">Tipe / Varian</th>
+                  <th class="py-3 pr-4">DKI Jakarta</th>
+                  <th class="py-3 pr-4">Bodetabek</th>
+                  <th class="py-3 text-right">Aksi</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--line)]">
+                                  <tr>
+                    <td class="py-3.5 pr-4 font-semibold text-ink">NLR B Microbus AC (NA)</td>
+                    <td class="tabular whitespace-nowrap py-3.5 pr-4">Rp 596.000.000</td>
+                    <td class="tabular whitespace-nowrap py-3.5 pr-4">Rp 607.000.000</td>
+                    <td class="py-3.5 text-right">
+                      <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20minta%20penawaran%20NLR%20B%20Microbus%20AC%20%28NA%29" target="_blank" rel="noopener" class="text-[12px] font-semibold text-accent hover:underline">Minta Penawaran â€º</a>
+                    </td>
+                  </tr>
+                                  <tr>
+                    <td class="py-3.5 pr-4 font-semibold text-ink">NLR B L Microbus AC (NA)</td>
+                    <td class="tabular whitespace-nowrap py-3.5 pr-4">Rp 643.000.000</td>
+                    <td class="tabular whitespace-nowrap py-3.5 pr-4">Rp 654.000.000</td>
+                    <td class="py-3.5 text-right">
+                      <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20minta%20penawaran%20NLR%20B%20L%20Microbus%20AC%20%28NA%29" target="_blank" rel="noopener" class="text-[12px] font-semibold text-accent hover:underline">Minta Penawaran â€º</a>
+                    </td>
+                  </tr>
+                              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="rounded-[24px] border border-line bg-white p-6 shadow-xs sm:p-8">
+          <h2 class="font-display text-xl font-bold">Aplikasi Karoseri</h2>
+          <p class="mt-1 text-[13px] text-muted">Tersedia pengurusan karoseri resmi satu pintu lengkap dengan SRUT.</p>
+          <ul class="mt-5 space-y-3">
+                          <li class="flex items-center gap-3 rounded-2xl bg-surface-2 px-4 py-3 text-[14px] font-medium">
+                <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-accent"></i>
+                <span>Microbus Standar AC</span>
+              </li>
+                          <li class="flex items-center gap-3 rounded-2xl bg-surface-2 px-4 py-3 text-[14px] font-medium">
+                <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-accent"></i>
+                <span>Microbus Luxury VIP</span>
+              </li>
+                          <li class="flex items-center gap-3 rounded-2xl bg-surface-2 px-4 py-3 text-[14px] font-medium">
+                <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-accent"></i>
+                <span>Ambulance / Mobile Clinic</span>
+              </li>
+                          <li class="flex items-center gap-3 rounded-2xl bg-surface-2 px-4 py-3 text-[14px] font-medium">
+                <i data-lucide="check-circle-2" class="h-4 w-4 shrink-0 text-accent"></i>
+                <span>Shuttle Korporat</span>
+              </li>
+                      </ul>
+          <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20ingin%20konsultasi%20karoseri%20untuk%20Isuzu%20Microbus" target="_blank" rel="noopener" class="btn btn-dark mt-6 w-full">
+            Konsultasi Karoseri <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= MEGA FOOTER (LAPISAN PUTIH DI ATAS MAROON) ================= -->
+  <footer class="layer-white mx-3 mb-6 px-6 pb-8 pt-14 sm:mx-5 lg:mx-8 lg:mb-8 lg:px-12" data-reveal>
+    <div class="mx-auto grid max-w-container gap-10 lg:grid-cols-[1.5fr_1fr_1.4fr]">
+      <!-- Brand & Kontak Depok -->
+      <div>
+        <a href="../index.html" class="inline-block">
+          <img src="../assets/img/logo-zirang-isuzu.png" alt="Zirang Isuzu" class="h-12 w-auto object-contain">
+        </a>
+        <p class="mt-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-accent">Sales Isuzu Indonesia · Dealer Isuzu Depok</p>
+        <p class="mt-1 text-[13px] font-medium text-ink-2">www.salesisuzuindonesia.com</p>
+
+        <ul class="mt-5 space-y-3 text-[13px] text-ink-2">
+          <li class="flex items-start gap-2.5">
+            <i data-lucide="phone" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
+            <div class="flex flex-wrap gap-x-2 gap-y-1 font-semibold">
+              <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20ingin%20konsultasi%20pembelian%20unit%20Isuzu." target="_blank" rel="noopener" class="hover:text-accent">0877 9888 3000</a>
+              <span class="text-muted">/</span>
+              <a href="https://wa.me/6282110992000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20ingin%20konsultasi%20pembelian%20unit%20Isuzu." target="_blank" rel="noopener" class="hover:text-accent">0821 1099 2000</a>
+            </div>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
+            <div class="flex flex-col gap-0.5 break-all">
+              <a href="mailto:salesisuzuindonesia@gmail.com" class="hover:text-accent">salesisuzuindonesia@gmail.com</a>
+              <a href="mailto:inirahmatkhan@gmail.com" class="hover:text-accent">inirahmatkhan@gmail.com</a>
+            </div>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
+            <span>Jl. Raya Bogor KM 37,5 Depok - 16415</span>
+          </li>
+        </ul>
+
+        <!-- 3 Social Media Icons (IG + FB + TikTok) dengan SVG pasti muncul -->
+        <div class="mt-6 flex flex-wrap gap-2.5">
+          <a href="https://www.instagram.com/salesisuzuindonesia?lqvp=MXZ6NzRjOTU1eGpibQ==" target="_blank" rel="noopener" aria-label="Instagram Sales Isuzu Indonesia" title="Instagram" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
+            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/share/1cVLXYoFD9/" target="_blank" rel="noopener" aria-label="Facebook Sales Isuzu Indonesia" title="Facebook" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
+            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true">
+              <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3H10v8h3.5z"/>
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@salesisuzuindonesia" target="_blank" rel="noopener" aria-label="TikTok Sales Isuzu Indonesia" title="TikTok" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
+            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.7a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Explore -->
+      <div>
+        <h4 class="text-[12px] font-semibold uppercase tracking-[0.14em] text-ink">Explore</h4>
+        <ul class="mt-4 space-y-2.5 text-[13px] text-muted">
+          <li><a class="hover:text-accent" href="../kontak.html">Kontak Kami</a></li>
+          <li><a class="hover:text-accent" href="../wawasan.html">Wawasan Niaga</a></li>
+          <li><a class="hover:text-accent" href="../tender.html">Form Tender Armada</a></li>
+          <li><a class="hover:text-accent" href="../business-hub.html">Business Hub</a></li>
+          <li><a class="hover:text-accent" href="../daftar-harga.html">Daftar Harga 2026</a></li>
+          <li><a class="hover:text-accent" href="../brosur.html">Brosur Isuzu Terbaru</a></li>
+          <li><a class="hover:text-accent" href="../simulasi-kredit.html">Simulasi Kredit</a></li>
+          <li><a class="hover:text-accent" href="../kalkulator-bbm.html">Kalkulator BBM Solar</a></li>
+          <li><a class="hover:text-accent" href="../isuzu-advisor.html">Isuzu Advisor</a></li>
+          <li><a class="hover:text-accent" href="../dana-tunai.html">Dana Tunai Truk</a></li>
+        </ul>
+      </div>
+
+      <!-- 14 Produk Isuzu Lengkap -->
+      <div>
+        <h4 class="text-[12px] font-semibold uppercase tracking-[0.14em] text-ink">Produk Isuzu</h4>
+        <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-[13px] text-muted">
+          <li><a class="hover:text-accent" href="../produk/isuzu-traga.html">Isuzu Traga</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-nlr.html">Isuzu NLR Truk</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-nlr-microbus.html">Isuzu Microbus</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-nmr.html">Isuzu NMR</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-nqr-bus.html">Isuzu NQR Bus</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-nps-4x4.html">Isuzu NPS (4x4)</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-giga-frr.html">Isuzu FRR</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-giga-ftr.html">Isuzu FTR</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-giga-fvr.html">Isuzu FVR</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-giga-fvm.html">Isuzu FVM</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-giga-fvz.html">Isuzu FVZ</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-giga-tractor-head.html">Isuzu Tractor Head</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-dmax.html">Isuzu D-Max</a></li>
+          <li><a class="hover:text-accent" href="../produk/isuzu-mux.html">Isuzu MU-X</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP LOGO ONLY (MOBILE & DESKTOP, TANPA TULISAN) ================= -->
+  <a href="https://wa.me/6287798883000?text=Halo%20Sales%20Isuzu%20Indonesia%2C%20saya%20ingin%20konsultasi%20pembelian%20unit%20Isuzu." target="_blank" rel="noopener" aria-label="Chat WhatsApp 0877 9888 3000" title="Chat WhatsApp 0877 9888 3000"
+     class="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-float transition duration-300 hover:scale-110 hover:bg-[#20BD5A] sm:bottom-6 sm:right-6" style="bottom:max(20px,env(safe-area-inset-bottom))">
+    <svg viewBox="0 0 32 32" class="h-7 w-7 fill-current" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.65-1.74A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.58 18.42c-.32.9-1.88 1.72-2.6 1.83-.68.1-1.54.15-2.49-.16-.58-.19-1.32-.43-2.27-.84-4-1.73-6.6-5.76-6.8-6.03-.2-.27-1.62-2.16-1.62-4.12 0-1.96 1.03-2.92 1.4-3.32.36-.4.8-.5 1.06-.5.27 0 .53 0 .76.01.24.01.57-.09.89.68.32.78 1.1 2.69 1.2 2.89.1.2.17.43.03.7-.13.27-.2.43-.4.66-.2.23-.42.52-.6.7-.2.2-.4.41-.17.8.23.4 1.02 1.69 2.2 2.74 1.51 1.35 2.79 1.77 3.19 1.97.4.2.63.17.86-.1.24-.27 1.01-1.18 1.28-1.58.27-.4.53-.33.9-.2.37.13 2.34 1.1 2.74 1.3.4.2.66.3.76.47.1.17.1.98-.22 1.88z"/>
+    </svg>
+  </a>
+
+  <script src="../assets/js/showroom.js"></script>
+</body>
+</html>
+
