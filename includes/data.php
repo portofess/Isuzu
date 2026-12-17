@@ -455,11 +455,11 @@ $ISUZU_PROMOS = [
     [
         'id' => 'traga',
         'title' => 'Promo Isuzu Traga 2026',
-        'subtitle' => 'DP Ringan mulai Rp 25 Jutaan & Angsuran Terjangkau',
+        'subtitle' => 'DP Ringan mulai 10% & Angsuran Terjangkau',
         'badge' => 'Waktu Terbatas',
         'model_slug' => 'isuzu-traga',
         'image' => 'assets/img/models/traga.jpg',
-        'highlights' => ['DP mulai Rp 25 Juta', 'Gratis servis berkala s/d 30.000 km', 'Tersedia paket Box Aluminium & Pick-up FD'],
+        'highlights' => ['DP mulai dari 10%', 'Gratis servis berkala s/d 30.000 km', 'Tersedia paket Box Aluminium & Pick-up FD'],
     ],
     [
         'id' => 'nlr',
@@ -626,7 +626,7 @@ $FAQS = [
     ],
     [
         'q' => 'Berapa minimal DP dan tenor kredit truk atau mobil Isuzu?',
-        'a' => 'DP mulai dari 15%–20% (tergantung tipe unit dan skema leasing) dengan pilihan tenor fleksibel mulai dari 1 tahun hingga 5 tahun melalui mitra pembiayaan resmi.',
+        'a' => 'DP mulai dari 10% (tergantung tipe unit dan skema leasing) dengan pilihan tenor fleksibel mulai dari 1 tahun hingga 5 tahun melalui mitra pembiayaan resmi.',
     ],
     [
         'q' => 'Apakah bisa sekalian pembuatan karoseri (Box, Bak, Dump, Freezer)?',

@@ -1,11 +1,11 @@
 :root {
-  /* ===== Maroon Brand Palette ===== */
-  --maroon-950: #360309;
-  --maroon-900: #590610;
-  --maroon-800: #7D0A18;
-  --maroon-700: #A31022;
-  --maroon-canvas: linear-gradient(160deg, #47040C 0%, #7E0B18 45%, #A31123 78%, #4A040C 100%);
-  --maroon-hero: radial-gradient(100% 90% at 75% 20%, #B81529 0%, #7D0A18 48%, #3B030A 100%);
+  /* ===== Bright Vivid Red Brand Palette ===== */
+  --maroon-950: #990B17;
+  --maroon-900: #B90F1E;
+  --maroon-800: #D81324;
+  --maroon-700: #EF1B2D;
+  --maroon-canvas: linear-gradient(160deg, #B90F1E 0%, #D91425 45%, #F22638 78%, #B50E1C 100%);
+  --maroon-hero: radial-gradient(100% 90% at 75% 20%, #FF2E40 0%, #DF1527 48%, #A80C19 100%);
 
   /* ===== Canvas & Surfaces ===== */
   --canvas: #F2F3F5;
@@ -24,14 +24,14 @@
   --line: rgba(14, 14, 16, .08);
   --line-strong: rgba(14, 14, 16, .15);
 
-  /* ===== Accent: Maroon Performance ===== */
-  --accent: #9E0E20;
-  --accent-600: #7D0A18;
-  --accent-700: #590610;
-  --accent-50: #FDECEF;
-  --accent-rgb: 158, 14, 32;
-  --accent-glow: 0 12px 28px -8px rgba(var(--accent-rgb), .52);
-  --accent-gradient: linear-gradient(90deg, #3B030A 0%, #7D0A18 55%, #B81529 100%);
+  /* ===== Accent: Bright Isuzu Red ===== */
+  --accent: #DC1426;
+  --accent-600: #B90F1E;
+  --accent-700: #990B17;
+  --accent-50: #FFF0F2;
+  --accent-rgb: 220, 20, 38;
+  --accent-glow: 0 12px 28px -8px rgba(var(--accent-rgb), .48);
+  --accent-gradient: linear-gradient(90deg, #B90F1E 0%, #DC1426 55%, #FF2E40 100%);
 
   /* ===== Status ===== */
   --success: #16A34A;
@@ -108,7 +108,7 @@ body {
   color: var(--ink);
 }
 .studio-dark {
-  background: radial-gradient(100% 80% at 50% 10%, #8A1120 0%, #4A050D 55%, #230206 100%);
+  background: radial-gradient(100% 80% at 50% 10%, #EF1B2D 0%, #BD101F 55%, #8C0813 100%);
   color: #FFFFFF;
 }
 .car-shadow { filter: drop-shadow(0 12px 14px rgba(0, 0, 0, .14)); }

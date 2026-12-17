@@ -413,21 +413,43 @@
           </li>
         </ul>
 
-        <!-- 3 Social Media Icons (IG + FB + TikTok) dengan SVG pasti muncul -->
-        <div class="mt-6 flex flex-wrap gap-2.5">
-          <a href="https://www.instagram.com/salesisuzuindonesia?lqvp=MXZ6NzRjOTU1eGpibQ==" target="_blank" rel="noopener" aria-label="Instagram Sales Isuzu Indonesia" title="Instagram" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
-            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        <!-- 3 Social Media Icons (IG + FB + TikTok) Berwarna Asli -->
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="https://www.instagram.com/salesisuzuindonesia?lqvp=MXZ6NzRjOTU1eGpibQ==" target="_blank" rel="noopener" aria-label="Instagram Sales Isuzu Indonesia" title="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-xl transition hover:scale-110 shadow-xs">
+            <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
+              <defs>
+                <radialGradient id="igGrad" cx="30%" cy="107%" r="150%">
+                  <stop offset="0%" stop-color="#fdf497"/>
+                  <stop offset="5%" stop-color="#fdf497"/>
+                  <stop offset="45%" stop-color="#fd5949"/>
+                  <stop offset="60%" stop-color="#d6249f"/>
+                  <stop offset="90%" stop-color="#285AEB"/>
+                </radialGradient>
+              </defs>
+              <rect width="48" height="48" rx="12" fill="url(#igGrad)"/>
+              <rect x="11" y="11" width="26" height="26" rx="7.5" fill="none" stroke="#fff" stroke-width="3"/>
+              <circle cx="24" cy="24" r="6" fill="none" stroke="#fff" stroke-width="3"/>
+              <circle cx="31.5" cy="16.5" r="1.8" fill="#fff"/>
             </svg>
           </a>
-          <a href="https://www.facebook.com/share/1cVLXYoFD9/" target="_blank" rel="noopener" aria-label="Facebook Sales Isuzu Indonesia" title="Facebook" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
-            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true">
-              <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3H10v8h3.5z"/>
+          <a href="https://www.facebook.com/share/1cVLXYoFD9/" target="_blank" rel="noopener" aria-label="Facebook Sales Isuzu Indonesia" title="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full transition hover:scale-110 shadow-xs">
+            <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
+              <defs>
+                <linearGradient id="fbGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+                  <stop offset="0%" stop-color="#18ACFE"/>
+                  <stop offset="100%" stop-color="#0163E0"/>
+                </linearGradient>
+              </defs>
+              <circle cx="24" cy="24" r="24" fill="url(#fbGrad)"/>
+              <path d="M26.8 39V26.5h4.2l.7-4.9h-4.9v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.5-.1-2-.2-3.8-.2-3.8 0-6.4 2.3-6.4 6.6v3.5h-4.3v4.9h4.3V39h5.2z" fill="#fff"/>
             </svg>
           </a>
-          <a href="https://www.tiktok.com/@salesisuzuindonesia" target="_blank" rel="noopener" aria-label="TikTok Sales Isuzu Indonesia" title="TikTok" class="btn-icon h-10 w-10 border border-line text-ink-2 hover:border-accent hover:text-accent">
-            <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true">
-              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.7a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/>
+          <a href="https://www.tiktok.com/@salesisuzuindonesia" target="_blank" rel="noopener" aria-label="TikTok Sales Isuzu Indonesia" title="TikTok" class="inline-flex h-10 w-10 items-center justify-center rounded-full transition hover:scale-110 shadow-xs">
+            <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
+              <circle cx="24" cy="24" r="24" fill="#000000"/>
+              <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#25F4EE" transform="translate(-1,-1)"/>
+              <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#FE2C55" transform="translate(1,1)"/>
+              <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#FFFFFF"/>
             </svg>
           </a>
         </div>
@@ -470,6 +492,12 @@
           <li><a class="hover:text-accent" href="../produk/isuzu-mux.html">Isuzu MU-X</a></li>
         </ul>
       </div>
+    </div>
+
+    <!-- Bottom Blue Block Bar -->
+    <div class="mx-auto mt-10 max-w-container rounded-2xl bg-[#0D6EFD] px-6 py-4 text-white shadow-sm flex flex-col gap-2 text-[12px] sm:flex-row sm:items-center sm:justify-between">
+      <span>&copy; 2026 Zirang Isuzu &mdash; Sales Isuzu Indonesia (www.salesisuzuindonesia.com).</span>
+      <span class="font-medium text-white/90">Dealer Isuzu Depok &bull; Harga OTR 2026</span>
     </div>
   </footer>
 

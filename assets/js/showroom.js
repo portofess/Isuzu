@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const label = btn.querySelector('[data-theme-label]');
       const iconMoon = btn.querySelector('[data-icon-maroon]');
       const iconSun = btn.querySelector('[data-icon-light]');
-      if (label) label.textContent = isLight ? 'Tema Maroon' : 'Tema Putih';
+      if (label) label.textContent = isLight ? 'Tema Merah' : 'Tema Putih';
       if (iconMoon) iconMoon.classList.toggle('hidden', !isLight);
       if (iconSun) iconSun.classList.toggle('hidden', isLight);
       btn.setAttribute('aria-pressed', String(isLight));
