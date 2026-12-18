@@ -52,10 +52,10 @@ require_once __DIR__ . '/includes/header.php';
           </div>
         </div>
 
-        <!-- GitHub Pages: Gambar jajaran mobil Isuzu transparan -->
-        <div class="hero-media-github relative mt-2 sm:-mt-[5vw] ml-auto w-full lg:-mt-[9vw] lg:w-[68%]">
+        <!-- GitHub Pages: Gambar jajaran mobil Isuzu berwarna-warni & transparan (lebih besar) -->
+        <div class="hero-media-github relative mt-2 sm:-mt-[6vw] ml-auto w-full lg:-mt-[10vw] lg:w-[78%]">
           <span class="floor-shadow"></span>
-          <img src="assets/img/hero-lineup.png" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="car-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
+          <img src="assets/img/hero-lineup-color.png" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="car-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
         </div>
       </div>
 

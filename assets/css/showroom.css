@@ -268,10 +268,10 @@ html[data-theme="light"] body {
 html.vercel-red-only [data-theme-toggle] {
   display: none !important;
 }
-.hero-media-vercel { display: none; }
-.hero-media-github { display: block; }
-html.vercel-red-only .hero-media-vercel { display: block; }
-html.vercel-red-only .hero-media-github { display: none; }
+.hero-media-vercel { display: none !important; }
+.hero-media-github { display: block !important; }
+html.vercel-red-only .hero-media-vercel { display: block !important; }
+html.vercel-red-only .hero-media-github { display: none !important; }
 html[data-theme="light"] .maroon-hero {
   background: radial-gradient(120% 80% at 50% 0%, #FAFAFB 0%, #ECEDEF 55%, #DFDFE2 100%);
   color: var(--ink);

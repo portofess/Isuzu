@@ -9,6 +9,12 @@
   <script>
     (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}if(localStorage.getItem('isuzu_scroll_blur')==='off'){document.documentElement.dataset.scrollBlur='off';}}catch(e){}})();
   </script>
+  <style>
+    .hero-media-vercel { display: none !important; }
+    .hero-media-github { display: block !important; }
+    html.vercel-red-only .hero-media-vercel { display: block !important; }
+    html.vercel-red-only .hero-media-github { display: none !important; }
+  </style>
 
   <!-- Fonts: Inter Tight (Display) + Inter (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -305,10 +311,10 @@
           </div>
         </div>
 
-        <!-- GitHub Pages: Gambar jajaran mobil Isuzu transparan -->
-        <div class="hero-media-github relative mt-2 sm:-mt-[5vw] ml-auto w-full lg:-mt-[9vw] lg:w-[68%]">
+        <!-- GitHub Pages: Gambar jajaran mobil Isuzu berwarna-warni & transparan (lebih besar) -->
+        <div class="hero-media-github relative mt-2 sm:-mt-[6vw] ml-auto w-full lg:-mt-[10vw] lg:w-[78%]">
           <span class="floor-shadow"></span>
-          <img src="assets/img/hero-lineup.png" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="car-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
+          <img src="assets/img/hero-lineup-color.png" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="car-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
         </div>
       </div>
 
