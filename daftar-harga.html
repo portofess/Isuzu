@@ -7,7 +7,7 @@
   <meta name="description" content="Daftar harga OTR DKI Jakarta, Bodetabek, dan Off The Road seluruh tipe Isuzu 2026: Traga, ELF, GIGA, D-Max, dan MU-X.">
   <link rel="icon" href="assets/img/logo-zirang-isuzu.png">
   <script>
-    (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}}catch(e){}})();
+    (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}if(localStorage.getItem('isuzu_scroll_blur')==='off'){document.documentElement.dataset.scrollBlur='off';}}catch(e){}})();
   </script>
 
   <!-- Fonts: Inter Tight (Display) + Inter (Body) -->
@@ -171,6 +171,13 @@
       </ul>
 
       <div class="flex items-center gap-2">
+        <button type="button" data-blur-toggle aria-pressed="true" title="Hidupkan atau matikan efek blur saat scroll"
+          class="inline-flex h-10 items-center gap-1.5 rounded-full border border-line bg-white/90 px-3 text-[12px] font-semibold text-ink shadow-xs transition hover:border-ink">
+          <span data-blur-dot class="h-2 w-2 rounded-full bg-accent transition-colors"></span>
+          <i data-lucide="sparkles" data-blur-icon-on class="h-3.5 w-3.5 text-accent"></i>
+          <i data-lucide="eye-off" data-blur-icon-off class="hidden h-3.5 w-3.5 text-muted"></i>
+          <span data-blur-label class="whitespace-nowrap">Blur: ON</span>
+        </button>
         <button type="button" data-theme-toggle aria-pressed="false" title="Ganti Tema Warna Website"
           class="inline-flex h-10 items-center gap-1.5 rounded-full border border-line bg-surface-2 px-3.5 text-[12px] font-semibold text-ink transition hover:border-ink">
           <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
@@ -215,6 +222,12 @@
         </nav>
       </div>
       <div class="space-y-2.5 pt-6">
+        <button type="button" data-blur-toggle aria-pressed="true" class="btn btn-outline w-full">
+          <span data-blur-dot class="h-2 w-2 rounded-full bg-accent transition-colors"></span>
+          <i data-lucide="sparkles" data-blur-icon-on class="h-4 w-4 text-accent"></i>
+          <i data-lucide="eye-off" data-blur-icon-off class="hidden h-4 w-4 text-muted"></i>
+          <span data-blur-label>Blur Scroll: ON</span>
+        </button>
         <button type="button" data-theme-toggle aria-pressed="false" class="btn btn-outline w-full">
           <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
           <i data-lucide="palette" data-icon-maroon class="hidden h-4 w-4 text-accent"></i>
@@ -1060,7 +1073,7 @@ document.getElementById('price-search')?.addEventListener('input', function() {
           </li>
         </ul>
 
-        <!-- 3 Social Media Icons (IG + FB + TikTok) Berwarna Asli -->
+        <!-- 4 Social Media Icons (IG + FB + TikTok + YouTube) Berwarna Asli -->
         <div class="mt-6 flex flex-wrap items-center gap-3">
           <a href="https://www.instagram.com/salesisuzuindonesia?lqvp=MXZ6NzRjOTU1eGpibQ==" target="_blank" rel="noopener" aria-label="Instagram Sales Isuzu Indonesia" title="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-xl transition hover:scale-110 shadow-xs">
             <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
@@ -1097,6 +1110,13 @@ document.getElementById('price-search')?.addEventListener('input', function() {
               <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#25F4EE" transform="translate(-1,-1)"/>
               <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#FE2C55" transform="translate(1,1)"/>
               <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#FFFFFF"/>
+            </svg>
+          </a>
+          <a href="https://www.youtube.com/@SALESISUZUINDONESIA" target="_blank" rel="noopener" aria-label="YouTube Sales Isuzu Indonesia" title="YouTube" class="inline-flex h-10 w-10 items-center justify-center rounded-full transition hover:scale-110 shadow-xs">
+            <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
+              <circle cx="24" cy="24" r="24" fill="#FF0000"/>
+              <path d="M35.6 18.7a3.2 3.2 0 0 0-2.2-2.3C31.4 15.8 24 15.8 24 15.8s-7.4 0-9.4.6a3.2 3.2 0 0 0-2.2 2.3C11.8 20.7 11.8 24 11.8 24s0 3.3.6 5.3a3.2 3.2 0 0 0 2.2 2.3c2 .6 9.4.6 9.4.6s7.4 0 9.4-.6a3.2 3.2 0 0 0 2.2-2.3c.6-2 .6-5.3.6-5.3s0-3.3-.6-5.3z" fill="#FFFFFF"/>
+              <polygon points="21.5,20.4 28.1,24 21.5,27.6" fill="#FF0000"/>
             </svg>
           </a>
         </div>

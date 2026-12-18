@@ -45,9 +45,9 @@ require_once __DIR__ . '/includes/header.php';
           ISUZU
         </h1>
 
-        <div class="relative mt-2 sm:-mt-[5vw] ml-auto w-full lg:-mt-[9vw] lg:w-[68%]">
+        <div class="relative mt-2 sm:-mt-[5vw] ml-auto w-full lg:-mt-[10vw] lg:w-[66%]">
           <span class="floor-shadow"></span>
-          <img src="assets/img/hero-lineup.png" alt="Jajaran Lengkap Kendaraan Isuzu — D-Max, MU-X, Traga, ELF, dan GIGA" class="car-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
+          <img src="assets/img/hero-showroom.png" alt="Showroom Resmi Zirang Isuzu — Dealer Isuzu Depok" class="showroom-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
         </div>
       </div>
 

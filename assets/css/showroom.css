@@ -112,6 +112,7 @@ body {
   color: #FFFFFF;
 }
 .car-shadow { filter: drop-shadow(0 12px 14px rgba(0, 0, 0, .14)); }
+.showroom-shadow { filter: drop-shadow(0 20px 28px rgba(0, 0, 0, .24)); }
 .floor-shadow {
   position: absolute; left: 12%; right: 12%; bottom: 2%; height: 8%;
   background: radial-gradient(50% 50% at 50% 50%, rgba(0, 0, 0, .14), transparent 72%);
@@ -239,6 +240,13 @@ html[data-theme="light"] .header-glass {
   opacity: 1;
   filter: blur(0px);
   transform: none;
+}
+html[data-scroll-blur="off"] [data-reveal] {
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+  transition: none !important;
+  will-change: auto;
 }
 
 /* ===== Focus & Reduced Motion ===== */

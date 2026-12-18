@@ -14,7 +14,7 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
   <meta name="description" content="<?= e($page_desc) ?>">
   <link rel="icon" href="assets/img/logo-zirang-isuzu.png">
   <script>
-    (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}}catch(e){}})();
+    (function(){try{var isGh=location.hostname.indexOf('github.io')!==-1;if(isGh){if(localStorage.getItem('isuzu_theme')!=='maroon'){document.documentElement.dataset.theme='light';}}else{delete document.documentElement.dataset.theme;document.documentElement.classList.add('vercel-red-only');}if(localStorage.getItem('isuzu_scroll_blur')==='off'){document.documentElement.dataset.scrollBlur='off';}}catch(e){}})();
   </script>
 
   <!-- Fonts: Inter Tight (Display) + Inter (Body) -->
@@ -178,6 +178,13 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
       </ul>
 
       <div class="flex items-center gap-2">
+        <button type="button" data-blur-toggle aria-pressed="true" title="Hidupkan atau matikan efek blur saat scroll"
+          class="inline-flex h-10 items-center gap-1.5 rounded-full border border-line bg-white/90 px-3 text-[12px] font-semibold text-ink shadow-xs transition hover:border-ink">
+          <span data-blur-dot class="h-2 w-2 rounded-full bg-accent transition-colors"></span>
+          <i data-lucide="sparkles" data-blur-icon-on class="h-3.5 w-3.5 text-accent"></i>
+          <i data-lucide="eye-off" data-blur-icon-off class="hidden h-3.5 w-3.5 text-muted"></i>
+          <span data-blur-label class="whitespace-nowrap">Blur: ON</span>
+        </button>
         <button type="button" data-theme-toggle aria-pressed="false" title="Ganti Tema Warna Website"
           class="inline-flex h-10 items-center gap-1.5 rounded-full border border-line bg-surface-2 px-3.5 text-[12px] font-semibold text-ink transition hover:border-ink">
           <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
@@ -222,6 +229,12 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
         </nav>
       </div>
       <div class="space-y-2.5 pt-6">
+        <button type="button" data-blur-toggle aria-pressed="true" class="btn btn-outline w-full">
+          <span data-blur-dot class="h-2 w-2 rounded-full bg-accent transition-colors"></span>
+          <i data-lucide="sparkles" data-blur-icon-on class="h-4 w-4 text-accent"></i>
+          <i data-lucide="eye-off" data-blur-icon-off class="hidden h-4 w-4 text-muted"></i>
+          <span data-blur-label>Blur Scroll: ON</span>
+        </button>
         <button type="button" data-theme-toggle aria-pressed="false" class="btn btn-outline w-full">
           <i data-lucide="sun" data-icon-light class="h-4 w-4 text-accent"></i>
           <i data-lucide="palette" data-icon-maroon class="hidden h-4 w-4 text-accent"></i>

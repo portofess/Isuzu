@@ -15,6 +15,7 @@ define('SITE_EMAIL_2', 'inirahmatkhan@gmail.com');
 define('SOCIAL_IG', 'https://www.instagram.com/salesisuzuindonesia?lqvp=MXZ6NzRjOTU1eGpibQ==');
 define('SOCIAL_FB', 'https://www.facebook.com/share/1cVLXYoFD9/');
 define('SOCIAL_TIKTOK', 'https://www.tiktok.com/@salesisuzuindonesia');
+define('SOCIAL_YOUTUBE', 'https://www.youtube.com/@SALESISUZUINDONESIA');
 define('SITE_ADDRESS', 'Jl. Raya Bogor KM 37,5 Depok - 16415');
 define('SITE_HOURS', 'Senin – Sabtu: 08.30 – 17.00 WIB · Minggu: Dengan Janji Temu');
 define('MAPS_EMBED_URL', 'https://maps.google.com/maps?q=Jl.+Raya+Bogor+KM+37.5+Depok+16415&t=&z=15&ie=UTF8&iwloc=&output=embed');

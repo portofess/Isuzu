@@ -204,6 +204,49 @@ document.addEventListener('DOMContentLoaded', () => {
 
   syncThemeUI(html.dataset.theme === 'light' ? 'light' : 'maroon');
 
+  // 8b. Scroll Blur Toggle (ON <-> OFF)
+  const blurToggles = document.querySelectorAll('[data-blur-toggle]');
+  const syncBlurUI = (isEnabled) => {
+    blurToggles.forEach((btn) => {
+      const label = btn.querySelector('[data-blur-label]');
+      const dot = btn.querySelector('[data-blur-dot]');
+      const iconOn = btn.querySelector('[data-blur-icon-on]');
+      const iconOff = btn.querySelector('[data-blur-icon-off]');
+      const isDrawerBtn = !!btn.closest('#mobile-drawer');
+      if (label) {
+        label.textContent = isDrawerBtn
+          ? (isEnabled ? 'Blur Scroll: ON' : 'Blur Scroll: OFF')
+          : (isEnabled ? 'Blur: ON' : 'Blur: OFF');
+      }
+      if (dot) {
+        dot.classList.toggle('bg-accent', isEnabled);
+        dot.classList.toggle('bg-faint', !isEnabled);
+      }
+      if (iconOn) iconOn.classList.toggle('hidden', !isEnabled);
+      if (iconOff) iconOff.classList.toggle('hidden', isEnabled);
+      btn.setAttribute('aria-pressed', String(isEnabled));
+      btn.setAttribute('title', isEnabled ? 'Matikan efek blur saat scroll' : 'Hidupkan efek blur saat scroll');
+    });
+  };
+
+  syncBlurUI(html.dataset.scrollBlur !== 'off');
+
+  blurToggles.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const currentlyOff = html.dataset.scrollBlur === 'off';
+      const nextEnabled = currentlyOff;
+      if (nextEnabled) {
+        delete html.dataset.scrollBlur;
+      } else {
+        html.dataset.scrollBlur = 'off';
+      }
+      try {
+        localStorage.setItem('isuzu_scroll_blur', nextEnabled ? 'on' : 'off');
+      } catch (e) {}
+      syncBlurUI(nextEnabled);
+    })
+  );
+
   toggles.forEach((btn) =>
     btn.addEventListener('click', () => {
       const next = html.dataset.theme === 'light' ? 'maroon' : 'light';

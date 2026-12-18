@@ -31,7 +31,7 @@
           </li>
         </ul>
 
-        <!-- 3 Social Media Icons (IG + FB + TikTok) Berwarna Asli -->
+        <!-- 4 Social Media Icons (IG + FB + TikTok + YouTube) Berwarna Asli -->
         <div class="mt-6 flex flex-wrap items-center gap-3">
           <a href="<?= e(SOCIAL_IG) ?>" target="_blank" rel="noopener" aria-label="Instagram Sales Isuzu Indonesia" title="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-xl transition hover:scale-110 shadow-xs">
             <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
@@ -68,6 +68,13 @@
               <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#25F4EE" transform="translate(-1,-1)"/>
               <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#FE2C55" transform="translate(1,1)"/>
               <path d="M31.6 18.8a6.8 6.8 0 0 1-4-1.3v8.4a7.1 7.1 0 1 1-6.1-7v3.6a3.5 3.5 0 1 0 2.5 3.4V11.2h3.6a6.8 6.8 0 0 0 4 5.4v2.2z" fill="#FFFFFF"/>
+            </svg>
+          </a>
+          <a href="<?= e(SOCIAL_YOUTUBE) ?>" target="_blank" rel="noopener" aria-label="YouTube Sales Isuzu Indonesia" title="YouTube" class="inline-flex h-10 w-10 items-center justify-center rounded-full transition hover:scale-110 shadow-xs">
+            <svg viewBox="0 0 48 48" class="h-10 w-10" aria-hidden="true">
+              <circle cx="24" cy="24" r="24" fill="#FF0000"/>
+              <path d="M35.6 18.7a3.2 3.2 0 0 0-2.2-2.3C31.4 15.8 24 15.8 24 15.8s-7.4 0-9.4.6a3.2 3.2 0 0 0-2.2 2.3C11.8 20.7 11.8 24 11.8 24s0 3.3.6 5.3a3.2 3.2 0 0 0 2.2 2.3c2 .6 9.4.6 9.4.6s7.4 0 9.4-.6a3.2 3.2 0 0 0 2.2-2.3c.6-2 .6-5.3.6-5.3s0-3.3-.6-5.3z" fill="#FFFFFF"/>
+              <polygon points="21.5,20.4 28.1,24 21.5,27.6" fill="#FF0000"/>
             </svg>
           </a>
         </div>
