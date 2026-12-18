@@ -45,13 +45,14 @@ require_once __DIR__ . '/includes/header.php';
           ISUZU
         </h1>
 
-        <div class="relative mt-2 sm:-mt-[5vw] ml-auto w-full lg:-mt-[10vw] lg:w-[66%]">
-          <span class="floor-shadow"></span>
-          <img src="assets/img/hero-showroom.png" alt="Showroom Resmi Zirang Isuzu — Dealer Isuzu Depok" class="showroom-shadow relative z-10 w-full h-auto object-contain" fetchpriority="high">
+        <div class="relative mt-2 sm:-mt-[4vw] ml-auto w-full lg:-mt-[8vw] lg:w-[64%]">
+          <div class="overflow-hidden rounded-[22px] sm:rounded-[28px] border-[3px] sm:border-4 border-white bg-white shadow-float">
+            <img src="assets/img/hero-showroom.jpg" alt="Showroom Resmi Zirang Isuzu — Dealer Isuzu Depok" class="block w-full h-auto object-cover" fetchpriority="high">
+          </div>
         </div>
       </div>
 
-      <div class="relative z-20 grid gap-10 pb-14 pt-6 lg:-mt-16 lg:grid-cols-[1fr_1.35fr] lg:items-end lg:pb-20">
+      <div class="relative z-20 grid gap-10 pb-14 pt-6 lg:pt-8 lg:grid-cols-[1fr_1.35fr] lg:items-end lg:pb-20">
         <div>
           <h2 class="theme-on-canvas font-display text-[clamp(1.7rem,3vw,2.6rem)] font-bold leading-[1.08] tracking-[-0.025em] text-white">
             Partner Terpercaya<br><span class="theme-on-canvas-muted text-white/80">Dealer Isuzu Depok.</span>
