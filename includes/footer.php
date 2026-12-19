@@ -135,5 +135,6 @@
   </a>
 
   <script src="assets/js/showroom.js"></script>
+  <script src="assets/js/admin-editor.js"></script>
 </body>
 </html>

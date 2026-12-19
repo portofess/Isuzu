@@ -84,6 +84,7 @@ $page_desc  = $page_desc ?? SITE_TAGLINE;
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <link rel="stylesheet" href="assets/css/showroom.css">
+  <link rel="stylesheet" href="assets/css/admin-editor.css">
 </head>
 <body class="bg-surface text-ink antialiased">
 

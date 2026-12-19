@@ -1,0 +1,125 @@
+/* ===== Portal Admin & Live Editor Styles ===== */
+body.admin-mode-active {
+  padding-top: 48px !important;
+  transition: margin-right 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+body.admin-mode-active #site-nav {
+  top: 48px !important;
+  transition: right 0.28s cubic-bezier(0.22, 1, 0.36, 1), top 0.2s ease;
+}
+body.admin-mode-active #site-opening {
+  display: none !important;
+}
+
+#isuzu-admin-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  z-index: 70;
+  background: #0e0e11;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  font-family: Inter, system-ui, sans-serif;
+  transition: right 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#isuzu-admin-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(92vw, 370px);
+  z-index: 80;
+  background: #ffffff;
+  color: #0e0e10;
+  border-left: 1px solid rgba(14, 14, 16, 0.1);
+  box-shadow: -16px 0 40px rgba(0, 0, 0, 0.16);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+body.admin-sidebar-open #isuzu-admin-sidebar {
+  transform: translateX(0);
+}
+
+@media (min-width: 768px) {
+  body.admin-sidebar-open {
+    margin-right: 370px !important;
+  }
+  body.admin-sidebar-open #site-nav,
+  body.admin-sidebar-open #isuzu-admin-bar {
+    right: 370px !important;
+  }
+}
+
+.admin-hover-target {
+  outline: 2px dashed rgba(14, 14, 16, 0.55) !important;
+  outline-offset: 4px !important;
+  border-radius: 8px;
+  cursor: pointer !important;
+}
+.maroon-hero .admin-hover-target,
+.studio-dark .admin-hover-target {
+  outline-color: rgba(255, 255, 255, 0.75) !important;
+}
+.admin-active-target {
+  outline: 2.5px solid #10b981 !important;
+  outline-offset: 4px !important;
+  border-radius: 8px;
+}
+
+.admin-btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease, background 0.15s ease;
+}
+.admin-btn-pill:active {
+  transform: scale(0.97);
+}
+.admin-btn-green {
+  background: #059669;
+  color: #ffffff;
+}
+.admin-btn-green:hover {
+  filter: brightness(1.1);
+}
+.admin-btn-dark {
+  background: #27272a;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.admin-btn-dark:hover {
+  background: #3f3f46;
+}
+.admin-btn-white {
+  background: #ffffff;
+  color: #111113;
+}
+.admin-btn-white:hover {
+  background: #f4f4f5;
+}
+
+.admin-hidden-item {
+  display: none !important;
+}
+body.admin-mode-active .admin-hidden-item {
+  display: revert !important;
+  opacity: 0.35 !important;
+  outline: 1.5px dashed #ef4444 !important;
+}

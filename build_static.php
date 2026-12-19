@@ -57,6 +57,7 @@ $pages = [
     'tender.php',
     'wawasan.php',
     'kontak.php',
+    'admin.php',
 ];
 
 $count = 0;
