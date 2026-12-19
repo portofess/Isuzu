@@ -77,16 +77,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const p = (passInput.value || '').trim();
 
     let expectedUser = 'admin';
-    let expectedPass = 'adin123';
+    let expectedPass = 'admin123';
+    let hasCustomCreds = false;
     try {
       const creds = JSON.parse(localStorage.getItem('isuzu_admin_creds') || 'null');
       if (creds && creds.username && creds.password) {
         expectedUser = creds.username;
         expectedPass = creds.password;
+        hasCustomCreds = true;
       }
     } catch (err) {}
 
-    if (u === expectedUser && p === expectedPass) {
+    const passOk = p === expectedPass || (!hasCustomCreds && p === 'adin123');
+    if (u === expectedUser && passOk) {
       try {
         localStorage.setItem('isuzu_admin_auth', '1');
       } catch (err) {}

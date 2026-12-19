@@ -267,7 +267,7 @@
     document.getElementById('admin-btn-account').addEventListener('click', () => {
       clearActive();
       let curUser = 'admin';
-      let curPass = 'adin123';
+      let curPass = 'admin123';
       try {
         const c = JSON.parse(localStorage.getItem(CREDS_KEY) || 'null');
         if (c && c.username) curUser = c.username;
