@@ -2,7 +2,7 @@
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/data.php';
 
-$page_title = 'Daftar Harga Isuzu 2026 Lengkap | ' . SITE_NAME . ' â€” ' . BRANCH_NAME;
+$page_title = 'Daftar Harga Isuzu 2026 Lengkap | ' . SITE_NAME . ' — ' . BRANCH_NAME;
 $page_desc  = 'Daftar harga OTR DKI Jakarta, Bodetabek, dan Off The Road seluruh tipe Isuzu 2026: Traga, ELF, GIGA, D-Max, dan MU-X.';
 require_once __DIR__ . '/includes/header.php';
 ?>
@@ -36,9 +36,9 @@ require_once __DIR__ . '/includes/header.php';
           <div class="flex flex-wrap items-center justify-between gap-3 border-b border-line bg-surface-2 px-6 py-4">
             <div>
               <h2 class="font-display text-lg font-bold"><?= e($model['name']) ?></h2>
-              <p class="text-[12px] text-muted"><?= e($model['category_label']) ?> Â· <?= e($model['price_note']) ?></p>
+              <p class="text-[12px] text-muted"><?= e($model['category_label']) ?> · <?= e($model['price_note']) ?></p>
             </div>
-            <a href="produk.php?slug=<?= e($model['slug']) ?>" class="text-[13px] font-semibold text-accent hover:underline">Lihat Spesifikasi â€º</a>
+            <a href="produk.php?slug=<?= e($model['slug']) ?>" class="text-[13px] font-semibold text-accent hover:underline">Lihat Spesifikasi ›</a>
           </div>
 
           <div class="overflow-x-auto px-6 py-2">

@@ -23,7 +23,7 @@ require_once __DIR__ . '/includes/header.php';
             <?php foreach ($ISUZU_MODELS as $model): ?>
               <optgroup label="<?= e($model['name']) ?>">
                 <?php foreach ($model['variants'] as $v): ?>
-                  <option value="<?= (int)$v['dki'] ?>" data-name="<?= e($v['name']) ?>"><?= e($v['name']) ?> â€” <?= e(format_rupiah($v['dki'])) ?></option>
+                  <option value="<?= (int)$v['dki'] ?>" data-name="<?= e($v['name']) ?>"><?= e($v['name']) ?> — <?= e(format_rupiah($v['dki'])) ?></option>
                 <?php endforeach; ?>
               </optgroup>
             <?php endforeach; ?>
@@ -62,24 +62,24 @@ require_once __DIR__ . '/includes/header.php';
       <div class="flex flex-col justify-between rounded-[24px] bg-dark p-7 text-white sm:p-9">
         <div>
           <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/60">Ringkasan Simulasi</span>
-          <h2 id="kr-title" class="mt-2 font-display text-xl font-bold">â€”</h2>
+          <h2 id="kr-title" class="mt-2 font-display text-xl font-bold">—</h2>
 
           <dl class="mt-6 space-y-4 divide-y divide-white/10">
             <div class="flex items-baseline justify-between pt-2">
               <dt class="text-[13px] text-white/70">Total Harga Unit + Karoseri</dt>
-              <dd id="kr-total" class="tabular font-display text-lg font-bold">â€”</dd>
+              <dd id="kr-total" class="tabular font-display text-lg font-bold">—</dd>
             </div>
             <div class="flex items-baseline justify-between pt-4">
               <dt class="text-[13px] text-white/70">Estimasi Uang Muka (DP)</dt>
-              <dd id="kr-dp-rp" class="tabular font-display text-xl font-bold">â€”</dd>
+              <dd id="kr-dp-rp" class="tabular font-display text-xl font-bold">—</dd>
             </div>
             <div class="flex items-baseline justify-between pt-4">
               <dt class="text-[13px] text-white/70">Pokok Hutang</dt>
-              <dd id="kr-pokok" class="tabular font-display text-lg font-semibold">â€”</dd>
+              <dd id="kr-pokok" class="tabular font-display text-lg font-semibold">—</dd>
             </div>
             <div class="flex items-baseline justify-between pt-4">
               <dt class="text-[13px] text-white/70">Estimasi Angsuran / Bulan</dt>
-              <dd id="kr-cicilan" class="tabular font-display text-3xl font-bold text-accent">â€”</dd>
+              <dd id="kr-cicilan" class="tabular font-display text-3xl font-bold text-accent">—</dd>
             </div>
           </dl>
         </div>
@@ -119,7 +119,7 @@ function calcKredit() {
   document.getElementById('kr-pokok').textContent = fmtIdr(pokok);
   document.getElementById('kr-cicilan').textContent = fmtIdr(cicilan) + ' /bln';
 
-  const msg = `Halo Sales Isuzu Indonesia, mohon hitungan kredit resmi untuk:\nâ€¢ Tipe: ${unitName}\nâ€¢ Harga+Karoseri: ${fmtIdr(total)}\nâ€¢ DP: ${dpPct}% (${fmtIdr(dpRp)})\nâ€¢ Tenor: ${tenor} bulan`;
+  const msg = `Halo Sales Isuzu Indonesia, mohon hitungan kredit resmi untuk:\n• Tipe: ${unitName}\n• Harga+Karoseri: ${fmtIdr(total)}\n• DP: ${dpPct}% (${fmtIdr(dpRp)})\n• Tenor: ${tenor} bulan`;
   document.getElementById('kr-wa-btn').href = 'https://wa.me/<?= WA_NUMBER ?>?text=' + encodeURIComponent(msg);
 }
 document.querySelectorAll('#kredit-form input, #kredit-form select').forEach(el => el.addEventListener('input', calcKredit));

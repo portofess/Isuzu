@@ -2,7 +2,7 @@
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/data.php';
 
-$page_title = 'Dana Tunai Truk Isuzu | ' . SITE_NAME . ' â€” ' . BRANCH_NAME;
+$page_title = 'Dana Tunai Truk Isuzu | ' . SITE_NAME . ' — ' . BRANCH_NAME;
 $page_desc  = 'Fasilitas pembiayaan dana tunai jaminan BPKB truk Isuzu (Traga, ELF, GIGA) proses cepat untuk modal kerja & ekspansi armada.';
 require_once __DIR__ . '/includes/header.php';
 ?>
@@ -16,7 +16,7 @@ require_once __DIR__ . '/includes/header.php';
           Dana Tunai Jaminan<br>BPKB Truk Isuzu
         </h1>
         <p class="mt-4 text-[15px] leading-relaxed text-ink-2">
-          Butuh tambahan modal usaha, peremajaan karoseri, atau ekspansi logistik? Manfaatkan fasilitas pembiayaan resmi dengan jaminan BPKB Isuzu Traga, ELF, hingga GIGA â€” pencairan cepat dan bunga kompetitif.
+          Butuh tambahan modal usaha, peremajaan karoseri, atau ekspansi logistik? Manfaatkan fasilitas pembiayaan resmi dengan jaminan BPKB Isuzu Traga, ELF, hingga GIGA — pencairan cepat dan bunga kompetitif.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
           <a href="<?= e(wa_link('Halo Sales Isuzu Indonesia, saya ingin konsultasi Dana Tunai jaminan BPKB Truk Isuzu.')) ?>" target="_blank" rel="noopener" class="btn btn-accent">
@@ -31,7 +31,7 @@ require_once __DIR__ . '/includes/header.php';
         <ul class="mt-4 space-y-3 text-[14px]">
           <li class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Unit tetap dapat beroperasi penuh mencari pemasukan</span></li>
           <li class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Plafon pencairan tinggi hingga 80% nilai taksasi unit</span></li>
-          <li class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Tenor fleksibel 12 â€“ 48 bulan melalui leasing resmi</span></li>
+          <li class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Tenor fleksibel 12 – 48 bulan melalui leasing resmi</span></li>
           <li class="flex items-start gap-3"><i data-lucide="check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i><span>Menerima unit atas nama perorangan maupun PT / CV</span></li>
         </ul>
       </div>
@@ -89,7 +89,7 @@ require_once __DIR__ . '/includes/header.php';
 <script>
 document.getElementById('dana-form')?.addEventListener('submit', function(e) {
   e.preventDefault();
-  const msg = `Halo Sales Isuzu Indonesia, saya ingin mengajukan Dana Tunai Truk Isuzu:\nâ€¢ Nama: ${document.getElementById('dt-nama').value}\nâ€¢ Unit/Tahun: ${document.getElementById('dt-unit').value}\nâ€¢ Kebutuhan Dana: ${document.getElementById('dt-dana').value}\nâ€¢ Domisili: ${document.getElementById('dt-kota').value}`;
+  const msg = `Halo Sales Isuzu Indonesia, saya ingin mengajukan Dana Tunai Truk Isuzu:\n• Nama: ${document.getElementById('dt-nama').value}\n• Unit/Tahun: ${document.getElementById('dt-unit').value}\n• Kebutuhan Dana: ${document.getElementById('dt-dana').value}\n• Domisili: ${document.getElementById('dt-kota').value}`;
   window.open('https://wa.me/<?= WA_NUMBER ?>?text=' + encodeURIComponent(msg), '_blank');
 });
 </script>

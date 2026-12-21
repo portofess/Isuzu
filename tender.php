@@ -16,7 +16,7 @@ require_once __DIR__ . '/includes/header.php';
           Form Tender &amp; Pengadaan Armada
         </h1>
         <p class="mt-3 text-[14px] leading-relaxed text-ink-2">
-          Tim fleet <?= e(DEALER_NAME) ?> â€” <?= e(SITE_NAME) ?> siap mendukung pengadaan unit dalam jumlah besar dengan harga khusus korporat, pengurusan karoseri resmi, dan dukungan purna jual prioritas.
+          Tim fleet <?= e(DEALER_NAME) ?> — <?= e(SITE_NAME) ?> siap mendukung pengadaan unit dalam jumlah besar dengan harga khusus korporat, pengurusan karoseri resmi, dan dukungan purna jual prioritas.
         </p>
 
         <ul class="mt-6 space-y-3 text-[13px] text-ink-2">
@@ -75,7 +75,7 @@ require_once __DIR__ . '/includes/header.php';
 <script>
 document.getElementById('tender-form')?.addEventListener('submit', function(e) {
   e.preventDefault();
-  const msg = `Halo Sales Isuzu Indonesia, berikut pengajuan Tender / Pengadaan Fleet:\nâ€¢ Perusahaan: ${document.getElementById('td-pt').value}\nâ€¢ PIC: ${document.getElementById('td-pic').value}\nâ€¢ No. HP: ${document.getElementById('td-hp').value}\nâ€¢ Email: ${document.getElementById('td-email').value}\nâ€¢ Unit: ${document.getElementById('td-unit').value} (${document.getElementById('td-qty').value} unit)\nâ€¢ Catatan: ${document.getElementById('td-note').value}`;
+  const msg = `Halo Sales Isuzu Indonesia, berikut pengajuan Tender / Pengadaan Fleet:\n• Perusahaan: ${document.getElementById('td-pt').value}\n• PIC: ${document.getElementById('td-pic').value}\n• No. HP: ${document.getElementById('td-hp').value}\n• Email: ${document.getElementById('td-email').value}\n• Unit: ${document.getElementById('td-unit').value} (${document.getElementById('td-qty').value} unit)\n• Catatan: ${document.getElementById('td-note').value}`;
   window.open('https://wa.me/<?= WA_NUMBER ?>?text=' + encodeURIComponent(msg), '_blank');
 });
 </script>

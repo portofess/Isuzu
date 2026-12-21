@@ -3,7 +3,7 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/data.php';
 
 $page_title = 'Brosur Isuzu Terbaru 2026 | ' . SITE_NAME;
-$page_desc  = 'Download brosur resmi 14 model Isuzu 2026 dari Sales Isuzu Indonesia (Zirang Isuzu â€” Dealer Isuzu Depok).';
+$page_desc  = 'Download brosur resmi 14 model Isuzu 2026 dari Sales Isuzu Indonesia (Zirang Isuzu — Dealer Isuzu Depok).';
 require_once __DIR__ . '/includes/header.php';
 ?>
 

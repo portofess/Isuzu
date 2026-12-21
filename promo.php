@@ -13,7 +13,7 @@ require_once __DIR__ . '/includes/header.php';
     <!-- Dark Promo Hero -->
     <div class="promo-hero-dark relative overflow-hidden rounded-[28px] bg-dark p-8 text-white sm:p-12">
       <span class="glass-dark inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-medium">
-        <i data-lucide="zap" class="h-3.5 w-3.5 text-accent"></i> Program 2026 Â· <?= e(BRANCH_NAME) ?>
+        <i data-lucide="zap" class="h-3.5 w-3.5 text-accent"></i> Program 2026 · <?= e(BRANCH_NAME) ?>
       </span>
       <h1 class="mt-4 font-display text-[clamp(2rem,4.5vw,3.5rem)] font-bold leading-[1] tracking-[-0.035em]">
         Promo Isuzu Terbaru 2026

@@ -3,7 +3,7 @@ require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/data.php';
 
 $sektor = $_GET['sektor'] ?? '';
-$page_title = 'Business Hub â€” Solusi Armada Industri | ' . SITE_NAME;
+$page_title = 'Business Hub — Solusi Armada Industri | ' . SITE_NAME;
 $page_desc  = 'Rekomendasi armada Isuzu untuk sektor FMCG, Logistik Indonesia, Retail, dan E-Commerce Fulfillment Hub.';
 require_once __DIR__ . '/includes/header.php';
 ?>

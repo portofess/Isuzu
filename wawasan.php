@@ -40,7 +40,7 @@ require_once __DIR__ . '/includes/header.php';
 
         <div class="mt-10 rounded-[24px] bg-surface-2 p-7">
           <h2 class="font-display text-xl font-bold">Butuh Penawaran &amp; Konsultasi Karoseri?</h2>
-          <p class="mt-1 text-[14px] text-muted">Tim <?= e(DEALER_NAME) ?> â€” <?= e(SITE_NAME) ?> siap membantu hitungan harga OTR &amp; karoseri sesuai kebutuhan Anda.</p>
+          <p class="mt-1 text-[14px] text-muted">Tim <?= e(DEALER_NAME) ?> — <?= e(SITE_NAME) ?> siap membantu hitungan harga OTR &amp; karoseri sesuai kebutuhan Anda.</p>
           <div class="mt-5 flex flex-wrap gap-3">
             <a href="<?= e(wa_link('Halo Sales Isuzu Indonesia, saya baru membaca artikel "' . $article['title'] . '" dan ingin konsultasi unit.')) ?>" target="_blank" rel="noopener" class="btn btn-accent">Chat WhatsApp <?= e(PHONE_DISPLAY) ?></a>
             <a href="daftar-harga.php" class="btn btn-outline">Cek Daftar Harga</a>

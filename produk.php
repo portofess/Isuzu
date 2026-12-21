@@ -16,10 +16,10 @@ if ($slug !== '') {
 }
 
 if ($selectedModel) {
-    $page_title = $selectedModel['name'] . ' â€” Spesifikasi & Harga 2026 | ' . SITE_NAME;
+    $page_title = $selectedModel['name'] . ' — Spesifikasi & Harga 2026 | ' . SITE_NAME;
     $page_desc  = $selectedModel['tagline'];
 } else {
-    $page_title = 'Katalog Produk Isuzu 2026 | ' . SITE_NAME . ' â€” ' . BRANCH_NAME;
+    $page_title = 'Katalog Produk Isuzu 2026 | ' . SITE_NAME . ' — ' . BRANCH_NAME;
     $page_desc  = 'Daftar lengkap 14 model kendaraan niaga dan SUV Isuzu: Traga, ELF, GIGA, D-Max, dan MU-X.';
 }
 require_once __DIR__ . '/includes/header.php';
@@ -69,7 +69,7 @@ require_once __DIR__ . '/includes/header.php';
       <div class="mx-auto max-w-container px-4 sm:px-6 lg:px-10">
         <div class="flex items-center justify-between">
           <h2 class="font-display text-2xl font-bold tracking-[-0.02em]">Spesifikasi Utama</h2>
-          <a href="brosur.php" class="text-[13px] font-semibold text-accent hover:underline">Lihat Brosur 2026 â€º</a>
+          <a href="brosur.php" class="text-[13px] font-semibold text-accent hover:underline">Lihat Brosur 2026 ›</a>
         </div>
         <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           <?php foreach ($selectedModel['specs'] as $sp): ?>
@@ -88,7 +88,7 @@ require_once __DIR__ . '/includes/header.php';
       <div class="mx-auto grid max-w-container gap-8 px-4 sm:px-6 lg:grid-cols-[1.5fr_1fr] lg:px-10">
         <div class="rounded-[24px] border border-line bg-white p-6 shadow-xs sm:p-8">
           <h2 class="font-display text-xl font-bold">Daftar Harga Varian <?= e($selectedModel['name']) ?> (2026)</h2>
-          <p class="mt-1 text-[13px] text-muted">Harga <?= e($selectedModel['price_note']) ?> â€” hubungi <?= e(PHONE_DISPLAY) ?> untuk diskon &amp; paket karoseri.</p>
+          <p class="mt-1 text-[13px] text-muted">Harga <?= e($selectedModel['price_note']) ?> — hubungi <?= e(PHONE_DISPLAY) ?> untuk diskon &amp; paket karoseri.</p>
 
           <div class="mt-5 overflow-x-auto">
             <table class="w-full text-left text-[14px]">
@@ -107,7 +107,7 @@ require_once __DIR__ . '/includes/header.php';
                     <td class="tabular whitespace-nowrap py-3.5 pr-4"><?= e(format_rupiah($v['dki'])) ?></td>
                     <td class="tabular whitespace-nowrap py-3.5 pr-4"><?= e(format_rupiah($v['bodetabek'])) ?></td>
                     <td class="py-3.5 text-right">
-                      <a href="<?= e(wa_link('Halo Sales Isuzu Indonesia, saya minta penawaran ' . $v['name'])) ?>" target="_blank" rel="noopener" class="text-[12px] font-semibold text-accent hover:underline">Minta Penawaran â€º</a>
+                      <a href="<?= e(wa_link('Halo Sales Isuzu Indonesia, saya minta penawaran ' . $v['name'])) ?>" target="_blank" rel="noopener" class="text-[12px] font-semibold text-accent hover:underline">Minta Penawaran ›</a>
                     </td>
                   </tr>
                 <?php endforeach; ?>
